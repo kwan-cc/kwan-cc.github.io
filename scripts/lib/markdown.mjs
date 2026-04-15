@@ -20,7 +20,7 @@ const extractToc = (state, toc, slugCounts) => {
     }
 
     const level = Number(token.tag.slice(1));
-    if (level !== 2 && level !== 3) {
+    if (level !== 2) {
       continue;
     }
 
@@ -36,19 +36,8 @@ const extractToc = (state, toc, slugCounts) => {
 
     token.attrSet("id", id);
 
-    if (level === 2) {
-      currentSection = { level, id, text, children: [] };
-      toc.push(currentSection);
-      continue;
-    }
-
-    const child = { level, id, text };
-    if (currentSection) {
-      currentSection.children.push(child);
-      continue;
-    }
-
-    toc.push({ ...child, children: [] });
+    currentSection = { level, id, text };
+    toc.push(currentSection);
   }
 };
 
@@ -90,6 +79,15 @@ const renderMarkdown = (markdown) => {
     md.renderer.rules.link_close ||
     ((tokens, idx, options, env, self) => self.renderToken(tokens, idx, options));
 
+  md.core.ruler.push("strip-first-h1", (state) => {
+    for (let i = 0; i < state.tokens.length; i += 1) {
+      const token = state.tokens[i];
+      if (token.type === "heading_open" && token.tag === "h1") {
+        state.tokens.splice(i, 3);
+        break;
+      }
+    }
+  });
   md.core.ruler.push("extract-toc", (state) => {
     extractToc(state, toc, slugCounts);
   });

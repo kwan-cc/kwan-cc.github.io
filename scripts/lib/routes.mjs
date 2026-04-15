@@ -8,12 +8,23 @@ const slugify = (value) => {
     .replace(/^-+|-+$/g, "");
 };
 
-const articlePath = ({ category, subcategory, title, slug }) => {
-  const categorySlug = slugify(category ?? "");
-  const subcategorySlug = slugify(subcategory ?? "");
-  const articleSlug = slug ? slugify(slug) : slugify(title ?? "");
-
-  return `/${categorySlug}/${subcategorySlug}/${articleSlug}/`;
+const usesSubcategoryCategory = (category) => {
+  const slug = slugify(category ?? "");
+  return slug === "exhibition" || slug === "exhibitions";
 };
 
-export { articlePath, slugify };
+const articlePath = ({ category, subcategory, title, slug }) => {
+  const categorySlug = slugify(category ?? "");
+  const articleSlug = slug ? slugify(slug) : slugify(title ?? "");
+
+  if (usesSubcategoryCategory(category)) {
+    const subcategorySlug = slugify(subcategory ?? "");
+    if (subcategorySlug) {
+      return `/${categorySlug}/${subcategorySlug}/${articleSlug}/`;
+    }
+  }
+
+  return `/${categorySlug}/${articleSlug}/`;
+};
+
+export { articlePath, slugify, usesSubcategoryCategory };

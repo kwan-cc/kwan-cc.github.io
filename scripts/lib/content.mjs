@@ -3,7 +3,7 @@ import path from "node:path";
 
 import matter from "gray-matter";
 
-import { slugify } from "./routes.mjs";
+import { slugify, usesSubcategoryCategory } from "./routes.mjs";
 
 const walkMarkdown = async (dir) => {
   const entries = await fs.readdir(dir, { withFileTypes: true });
@@ -25,13 +25,38 @@ const walkMarkdown = async (dir) => {
   return files;
 };
 
+const extractFirstImage = (value) => {
+  const text = String(value ?? "");
+  const markdownRegex = /!\[[^\]]*\]\(([^)\s]+)(?:\s+["'][^"']*["'])?\)/g;
+  const htmlRegex = /<img[^>]+src=["']([^"']+)["'][^>]*>/gi;
+  const markdownMatch = markdownRegex.exec(text);
+  const htmlMatch = htmlRegex.exec(text);
+
+  if (!markdownMatch && !htmlMatch) {
+    return "";
+  }
+
+  if (markdownMatch && htmlMatch) {
+    return markdownMatch.index <= htmlMatch.index
+      ? markdownMatch[1]
+      : htmlMatch[1];
+  }
+
+  return (markdownMatch ?? htmlMatch)[1];
+};
+
 const normalizeContent = (filePath, rootDir, data, content) => {
   const relativePath = path.relative(rootDir, filePath);
   const pathSegments = relativePath.split(path.sep);
   const rawCategory = data.category ?? pathSegments[0] ?? "";
-  const rawSubcategory = data.subcategory ?? pathSegments[1] ?? "";
   const category = rawCategory.trim() ? rawCategory : "uncategorized";
-  const subcategory = rawSubcategory.trim() ? rawSubcategory : "general";
+  const shouldUseSubcategory = usesSubcategoryCategory(category);
+  const rawSubcategory = data.subcategory ?? (shouldUseSubcategory ? pathSegments[1] ?? "" : "");
+  const subcategory = shouldUseSubcategory
+    ? rawSubcategory.trim()
+      ? rawSubcategory
+      : "general"
+    : "";
   const filename = path.basename(filePath, ".md");
   const title = data.title ?? filename;
   const slugSource = data.slug ?? title;
@@ -61,6 +86,7 @@ const normalizeContent = (filePath, rootDir, data, content) => {
     date: normalizeDate(data.date),
     description: data.description ?? data.summary ?? "",
     content,
+    thumbnail: extractFirstImage(content),
   };
 };
 

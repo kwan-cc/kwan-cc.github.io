@@ -1,16 +1,22 @@
 <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/80 backdrop-blur">
-  <nav class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-4 sm:px-6" aria-label="Primary">
+  <nav class="mx-auto flex max-w-7xl flex-wrap items-center gap-3 gap-y-2 px-2 py-3 sm:px-3 sm:py-4 lg:px-4 md:flex-nowrap" aria-label="Primary">
     <a class="flex min-w-0 items-center gap-3" href="/" aria-label="Back to home">
-      <div class="h-9 w-9 shrink-0 rounded-full border border-slate-300"></div>
+      <img
+        class="h-12 w-auto shrink-0 object-contain sm:h-16 lg:h-[72px]"
+        src="/assets/images/Stacked%20Logo%20-%20Transparent.png"
+        alt="Manufacturing Insights Hub logo"
+      />
       <div class="min-w-0">
-        <p class="hidden text-[10px] uppercase tracking-[0.2em] text-slate-500 sm:block">Personal Research</p>
-        <p class="text-base font-semibold leading-tight sm:text-lg">Research Reports</p>
+        <p class="text-base font-semibold leading-tight sm:text-lg">Manufacturing Insights Hub</p>
+        <p class="text-xs text-slate-500 sm:text-sm hidden sm:block">Your Gateway to Manufacturing Insights and Innovations</p>
       </div>
     </a>
-    <div class="flex items-center gap-2 sm:gap-3">
-      <div class="nav-scroll hidden items-center gap-2 overflow-x-auto whitespace-nowrap pb-1 md:flex">
+    <div class="hidden flex-1 justify-center md:flex">
+      <div class="nav-scroll flex items-center gap-2 overflow-x-auto whitespace-nowrap pb-1">
         {{navItems}}
       </div>
+    </div>
+    <div class="flex items-center gap-2 sm:gap-3">
       <button
         class="inline-flex h-11 cursor-pointer items-center gap-2 rounded-full border border-slate-300 px-2 text-xs uppercase tracking-[0.2em] transition-colors duration-200 hover:border-blue-600 hover:text-blue-600 sm:px-4"
         data-search-open
@@ -42,7 +48,7 @@
     </div>
   </nav>
   <div class="border-t border-slate-200 bg-white/95 md:hidden" data-nav-menu id="primary-navigation" hidden>
-    <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-4 py-3 sm:px-6">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-2 px-2 py-3 sm:px-3 lg:px-4">
       {{navItems}}
     </div>
   </div>

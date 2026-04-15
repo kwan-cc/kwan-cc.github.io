@@ -1,5 +1,15 @@
 {{navbar}}
-<main class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12">
-  <h1 class="text-3xl font-semibold">{{title}}</h1>
-  <div class="mt-6">{{items}}</div>
+<main class="mx-auto max-w-6xl px-3 sm:px-4 lg:px-6 py-12">
+  <div class="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+    <h1 class="text-3xl font-semibold">{{title}}</h1>
+    {{breadcrumbs}}
+  </div>
+  <div class="mt-8 {{layoutClass}}">
+    {{subcategoryMenu}}
+    <div>
+      <div>{{items}}</div>
+      {{subcategoryMenuBottom}}
+      {{pagination}}
+    </div>
+  </div>
 </main>

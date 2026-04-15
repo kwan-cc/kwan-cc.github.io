@@ -1,9 +1,10 @@
 import { articlePath } from "./routes.mjs";
+import { stripMarkdown } from "./render.mjs";
 
 const buildSearchIndex = (items) => {
   return items.map((item) => ({
     title: item.title,
-    description: item.description,
+    description: stripMarkdown(item.description),
     category: item.category,
     subcategory: item.subcategory,
     path: articlePath(item),
