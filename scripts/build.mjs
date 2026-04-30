@@ -858,6 +858,17 @@ export async function buildSite({ contentDir = "blogs", outDir = "public" } = {}
     JSON.stringify(searchIndex, null, 2)
   );
 
+  const sitemapSource = path.join("static", "sitemap.xml");
+  const sitemapTarget = path.join(outDir, "sitemap.xml");
+  try {
+    await fs.access(sitemapSource);
+    await fs.copyFile(sitemapSource, sitemapTarget);
+  } catch (error) {
+    if (error?.code !== "ENOENT") {
+      throw error;
+    }
+  }
+
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
