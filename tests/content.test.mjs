@@ -54,12 +54,24 @@ test("loadContent sorts deterministically and normalizes dates", async () => {
         "",
       ].join("\n"),
     );
+    await fs.writeFile(
+      path.join(blogRoot, "c.md"),
+      [
+        "---",
+        "title: \"Invalid date\"",
+        "slug: \"invalid-date\"",
+        "date: \"not a date\"",
+        "---",
+        "# Invalid date",
+        "",
+      ].join("\n"),
+    );
 
     const items = await loadContent(tempRoot);
 
     assert.deepEqual(
       items.map((item) => item.slug),
-      ["second", "first"],
+      ["second", "first", "invalid-date"],
     );
 
     const second = items.find((item) => item.slug === "second");

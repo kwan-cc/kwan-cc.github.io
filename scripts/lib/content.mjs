@@ -101,7 +101,14 @@ const loadContent = async (rootDir) => {
     items.push(normalizeContent(filePath, rootDir, data, content));
   }
 
-  items.sort((a, b) => new Date(b.date) - new Date(a.date));
+  items.sort((a, b) => {
+    const aTime = Date.parse(a.date);
+    const bTime = Date.parse(b.date);
+
+    if (Number.isNaN(aTime)) return Number.isNaN(bTime) ? 0 : 1;
+    if (Number.isNaN(bTime)) return -1;
+    return bTime - aTime;
+  });
   return items;
 };
 
