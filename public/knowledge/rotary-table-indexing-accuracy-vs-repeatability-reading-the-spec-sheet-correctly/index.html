@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rotary Table Indexing Accuracy vs Repeatability: Reading the Spec Sheet Correctly | Manufacturing Insights Hub</title>
+    <meta name="description" content="Indexing accuracy and repeatability on a CNC rotary table measure different errors. See how ISO 230-2 defines each, how they convert to microns, and how to verify them." />
+    <meta property="og:title" content="Rotary Table Indexing Accuracy vs Repeatability: Reading the Spec Sheet Correctly | Manufacturing Insights Hub" />
+    <meta property="og:description" content="Indexing accuracy and repeatability on a CNC rotary table measure different errors. See how ISO 230-2 defines each, how they convert to microns, and how to verify them." />
+    <meta property="og:url" content="/knowledge/rotary-table-indexing-accuracy-vs-repeatability-reading-the-spec-sheet-correctly/" />
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-NDDB38B4");
+    </script>
+    <!-- End Google Tag Manager -->
+    <link rel="icon" href="/assets/images/Stacked%20Logo%20-%20Transparent.png" type="image/png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/assets/site.62474503020f.css" />
+  </head>
+  <body class="bg-[var(--color-background)] text-[var(--color-text)]">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-NDDB38B4"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <a
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:text-slate-900 focus:shadow"
+      href="#main-content"
+    >
+      Skip to main content
+    </a>
+    <div id="main-content">
+      <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/80 backdrop-blur">
+  <nav class="mx-auto flex max-w-7xl flex-wrap items-center gap-3 gap-y-2 px-2 py-3 sm:px-3 sm:py-4 lg:px-4 md:flex-nowrap" aria-label="Primary">
+    <a class="flex min-w-0 items-center gap-3" href="/" aria-label="Back to home">
+      <img
+        class="h-12 w-auto shrink-0 object-contain sm:h-16 lg:h-[72px]"
+        src="/assets/images/Stacked%20Logo%20-%20Transparent.png"
+        alt="Manufacturing Insights Hub logo"
+      />
+      <div class="min-w-0">
+        <p class="text-base font-semibold leading-tight sm:text-lg">Manufacturing Insights Hub</p>
+        <p class="text-xs text-slate-500 sm:text-sm hidden sm:block">Your Gateway to Manufacturing Insights and Innovations</p>
+      </div>
+    </a>
+    <div class="hidden flex-1 justify-center md:flex">
+      <div class="nav-scroll flex items-center gap-2 overflow-x-auto whitespace-nowrap pb-1">
+        <a class="rounded-full border px-3 py-1 text-sm font-medium transition-colors duration-200 border-transparent text-slate-600 hover:border-blue-600 hover:text-blue-600" href="/exhibition/">Exhibition</a><a class="rounded-full border px-3 py-1 text-sm font-medium transition-colors duration-200 border-transparent text-slate-600 hover:border-blue-600 hover:text-blue-600" href="/firm-news/">Firm News</a><a class="rounded-full border px-3 py-1 text-sm font-medium transition-colors duration-200 border-blue-600 bg-blue-50 text-blue-700" href="/knowledge/">Knowledge</a><a class="rounded-full border px-3 py-1 text-sm font-medium transition-colors duration-200 border-transparent text-slate-600 hover:border-blue-600 hover:text-blue-600" href="/market-trends/">Market Trends</a>
+      </div>
+    </div>
+    <div class="flex items-center gap-2 sm:gap-3">
+      <button
+        class="inline-flex h-11 cursor-pointer items-center gap-2 rounded-full border border-slate-300 px-2 text-xs uppercase tracking-[0.2em] transition-colors duration-200 hover:border-blue-600 hover:text-blue-600 sm:px-4"
+        data-search-open
+        type="button"
+        aria-haspopup="dialog"
+        aria-controls="search-modal"
+        aria-label="Open search"
+      >
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.5" y2="16.5"></line>
+        </svg>
+        <span class="hidden sm:inline">Search</span>
+      </button>
+      <button
+        class="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-slate-300 text-slate-700 transition-colors duration-200 hover:border-blue-600 hover:text-blue-600 md:hidden"
+        type="button"
+        data-nav-toggle
+        aria-controls="primary-navigation"
+        aria-expanded="false"
+        aria-label="Toggle menu"
+      >
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+  </nav>
+  <div class="border-t border-slate-200 bg-white/95 md:hidden" data-nav-menu id="primary-navigation" hidden>
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-2 px-2 py-3 sm:px-3 lg:px-4">
+      <a class="rounded-full border px-3 py-1 text-sm font-medium transition-colors duration-200 border-transparent text-slate-600 hover:border-blue-600 hover:text-blue-600" href="/exhibition/">Exhibition</a><a class="rounded-full border px-3 py-1 text-sm font-medium transition-colors duration-200 border-transparent text-slate-600 hover:border-blue-600 hover:text-blue-600" href="/firm-news/">Firm News</a><a class="rounded-full border px-3 py-1 text-sm font-medium transition-colors duration-200 border-blue-600 bg-blue-50 text-blue-700" href="/knowledge/">Knowledge</a><a class="rounded-full border px-3 py-1 text-sm font-medium transition-colors duration-200 border-transparent text-slate-600 hover:border-blue-600 hover:text-blue-600" href="/market-trends/">Market Trends</a>
+    </div>
+  </div>
+</header>
+
+<main class="mx-auto max-w-6xl px-3 sm:px-4 lg:px-6 py-12">
+  <div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_240px]">
+    <article>
+      <div class="mb-4 flex justify-start">
+    <nav aria-label="Breadcrumb" class="text-xs text-slate-500">
+      <div class="flex flex-wrap items-center justify-end gap-x-2 gap-y-1"><a class="hover:text-blue-600" href="/">Home</a><span class="text-slate-300">/</span><a class="hover:text-blue-600" href="/knowledge/">Knowledge</a><span class="text-slate-300">/</span><span class="text-slate-900" aria-current="page">Rotary Table Indexing Accuracy vs Repeatability: Reading the Spec Sheet Correctly</span></div>
+    </nav>
+  </div>
+      <div class="lg:hidden mt-6 rounded border border-slate-200 p-4">
+        <button
+          type="button"
+          class="flex w-full items-center justify-between text-sm font-semibold"
+          data-toc-toggle
+          aria-expanded="false"
+        >
+          <span>Table of Contents</span>
+          <span class="text-slate-500">Toggle</span>
+        </button>
+        <div class="mt-3" data-toc-panel hidden aria-hidden="true">
+          <ul class="space-y-2 text-sm text-slate-600">
+          <li>
+            <a data-toc-link="what-each-number-actually-measures" class="hover:text-blue-600" href="#what-each-number-actually-measures">What Each Number Actually Measures</a>
+          </li>
+          <li>
+            <a data-toc-link="converting-arc-seconds-into-microns-at-the-part" class="hover:text-blue-600" href="#converting-arc-seconds-into-microns-at-the-part">Converting Arc Seconds into Microns at the Part</a>
+          </li>
+          <li>
+            <a data-toc-link="which-number-governs-which-job" class="hover:text-blue-600" href="#which-number-governs-which-job">Which Number Governs Which Job</a>
+          </li>
+          <li>
+            <a data-toc-link="how-the-numbers-are-verified" class="hover:text-blue-600" href="#how-the-numbers-are-verified">How the Numbers Are Verified</a>
+          </li>
+          <li>
+            <a data-toc-link="faq" class="hover:text-blue-600" href="#faq">FAQ</a>
+          </li>
+          <li>
+            <a data-toc-link="conclusion" class="hover:text-blue-600" href="#conclusion">Conclusion</a>
+          </li>
+          <li>
+            <a data-toc-link="references" class="hover:text-blue-600" href="#references">References</a>
+          </li></ul>
+        </div>
+      </div>
+      <div>
+        <h1 class="text-3xl font-semibold">Rotary Table Indexing Accuracy vs Repeatability: Reading the Spec Sheet Correctly</h1>
+        <p class="text-sm text-slate-500">Sep 23, 2026</p>
+      </div>
+      <div class="prose prose-slate mt-8 max-w-none"><p><img src="https://www.tanshing.com/storage/media/technology/technology03.jpg" alt=""></p>
+<p>A typical CNC rotary table data sheet lists two angular figures side by side, for example an indexing accuracy of ±5 arc seconds and a repeatability of ±1 arc second. Buyers often read the smaller number as the table's &quot;real&quot; precision. That is a mistake with a cost. The two values describe different kinds of error, they matter for different machining jobs, and a table can meet one comfortably while struggling with the other.</p>
+<p>Knowing which number governs your part, and how it was measured, is what separates a useful specification from a catalog headline.</p>
+<h2 id="what-each-number-actually-measures">What Each Number Actually Measures</h2>
+<p>The reference most machine tool builders use is ISO 230-2, the test code for determining the accuracy and repeatability of positioning of numerically controlled axes. The standard states that its methods apply equally to linear and rotary axes, so a rotary table is tested with the same logic as a linear slide.</p>
+<p>The test works like this. The table is commanded to a set of target angles. At each one, the actual position is measured and the positioning deviation is recorded as actual minus target. For a rotary axis up to 360°, each target is approached five times from each direction.</p>
+<p>From those readings, ISO 230-2 derives several parameters. Two of them map to the two spec sheet numbers:</p>
+<p><strong>Repeatability (R)</strong> is built from the scatter of repeated approaches to the same target. The standard calculates a standard deviation at each position and expresses repeatability as a range of four times that value (a coverage factor of k = 2 on each side). In plain terms, repeatability answers: if I send the table to 90° ten times, how tightly do the results cluster?</p>
+<p><strong>Positioning accuracy (A)</strong> combines two things: the systematic error of the axis (how far the average position at each target sits from where it should be, across the whole revolution) and the repeatability scatter. It answers a different question: across all the angles I might command, what is the full band in which the real position will fall?</p>
+<p>Two other parameters are worth knowing because they explain gaps between the headline numbers. <strong>Reversal error (B)</strong> is the difference between the average position reached from the clockwise and counterclockwise directions, which is where worm gear backlash shows up. <strong>Systematic positioning error (E)</strong> is the spread of the average deviations and reflects things like gear pitch variation or encoder error that repeat every time.</p>
+<p>This is why accuracy is normally the larger number. A table can return to the same wrong angle very consistently. That is high repeatability with a systematic offset, and only the accuracy figure reveals it.</p>
+<h2 id="converting-arc-seconds-into-microns-at-the-part">Converting Arc Seconds into Microns at the Part</h2>
+<p>Arc seconds feel abstract until they are converted into linear error at the radius where you are cutting. One arc second is about 4.85 microradians, so the linear error equals the radius multiplied by that angle.</p>
+<table>
+<thead>
+<tr>
+<th>Radius from table center</th>
+<th>Error per 1 arc second</th>
+<th>Error at ±5 arc seconds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100 mm</td>
+<td>about 0.5 µm</td>
+<td>about ±2.4 µm</td>
+</tr>
+<tr>
+<td>200 mm</td>
+<td>about 1.0 µm</td>
+<td>about ±4.8 µm</td>
+</tr>
+<tr>
+<td>300 mm</td>
+<td>about 1.5 µm</td>
+<td>about ±7.3 µm</td>
+</tr>
+<tr>
+<td>500 mm</td>
+<td>about 2.4 µm</td>
+<td>about ±12.1 µm</td>
+</tr>
+</tbody>
+</table>
+<p>The table makes one point obvious: the same angular specification produces very different part errors depending on part size and fixture layout. A ±5 arc second table is comfortable for a hole pattern on a 150 mm diameter flange with ±0.02 mm positional tolerance. The same table deserves a closer look for a large housing where the critical features sit 500 mm from the axis and the tolerance is tight.</p>
+<p>The conversion also shows why the measurement report matters more than the catalog value. A Roketsan calibration study published at the 2019 International Congress of Metrology tested a turn table rated at ±3 arc seconds using a laser interferometer under ISO 230-2. It measured a bi-directional positioning error of 2.62 arc seconds, repeatability of 1.79 arc seconds, and a reversal error of only 0.16 arc seconds. Those figures show how the parameters relate in a real test: the accuracy band sat inside the rating, while repeatability consumed most of it.</p>
+<h2 id="which-number-governs-which-job">Which Number Governs Which Job</h2>
+<p>The practical question is whether your features depend on absolute angles or on returning to the same angle.</p>
+<p><strong>Accuracy governs when features at different angles must relate to each other.</strong> Four faces of a valve body, a bolt circle drilled in one setup, or a cam profile machined across many positions all depend on the table stopping where the program says, at every angle. Systematic error and reversal error both feed straight into the part.</p>
+<p><strong>Repeatability governs when the same angle is revisited.</strong> Batch production that indexes to the same few positions for every part, or a process that probes a feature once and then relies on returning to that position, depends on consistency more than on the absolute angle. A systematic offset at a given position can be measured once and compensated, while random scatter cannot.</p>
+<p><strong>Direction of approach matters.</strong> If the program approaches some targets clockwise and others counterclockwise, reversal error enters the result. Approaching critical angles from one direction keeps that error out of the part. If your process cannot do that, look at the bi-directional figures, not the unidirectional ones.</p>
+<p><strong>Clamping changes the picture.</strong> Many tables clamp the platter after indexing so cutting forces do not act on the drive. ISO 230-2 requires the machine to be tested unloaded, without a workpiece. A heavy fixture, an off-center load, or clamping-induced movement are not captured in a standard positioning test, so ask how the table behaves clamped and under your expected load.</p>
+<p>Table design also sets limits. A table that locks on a toothed coupling can only stop at the increments its coupling allows, such as every 1° or 5°, while a worm-driven servo table can position at any commanded angle. If your part needs a 7.5° spacing, the coupling type decides the question before accuracy is even considered.</p>
+<h2 id="how-the-numbers-are-verified">How the Numbers Are Verified</h2>
+<p>ISO 230-2 names the typical instruments for rotary axes: precision polygons with autocollimators, reference indexing tables used with a laser interferometer or autocollimator, and reference rotary encoders. The Roketsan study compared a laser interferometer with a rotary reference head against the original equipment maker's polygon and autocollimator results and found the two methods gave very similar values, with the laser setup being faster to run.</p>
+<p>Several conditions in the standard have a direct effect on the numbers you receive:</p>
+<ul>
+<li><strong>Target positions.</strong> For a measurement travel beyond 180°, at least eight target positions are required, and the principal positions 0°, 90°, 180° and 270° should be included.</li>
+<li><strong>Compensation points.</strong> Target positions used for acceptance tests must differ from the sampling points used to build the axis compensation table. Otherwise the test simply confirms the compensation at the points it was tuned for.</li>
+<li><strong>Temperature.</strong> Measurements ideally take place at 20 °C, with the machine thermally stable, and actual temperatures must be stated in the report.</li>
+<li><strong>Warm-up and compensation disclosure.</strong> The warm-up routine and any built-in compensation active during the test must be recorded.</li>
+</ul>
+<p>The Roketsan paper groups rotary axis error sources into geometric, thermal and load-induced errors. When results fall outside specification, correction can be applied electronically from the measured deviations, and in some cases mechanical adjustment is needed, after which the full test is repeated.</p>
+<p>For buyers, this translates into a short list of questions worth adding to a quotation request:</p>
+<ul>
+<li>Which standard and edition were used, and are the reported values uni-directional or bi-directional?</li>
+<li>How many target positions were measured, with which instrument, and at what temperature?</li>
+<li>Was the table clamped at each position, and was any controller compensation active?</li>
+<li>Is an individual test report supplied for each serial number, or only a catalog value?</li>
+<li>What does the maker recommend for re-checking accuracy after installation and over time?</li>
+</ul>
+<h2 id="faq">FAQ</h2>
+<p><strong>Q: Does a repeatability figure stay constant as the worm gear wears?</strong>
+A: Not necessarily. Wear in a worm set tends to increase backlash, which appears as a growing reversal error and can widen the bi-directional accuracy band even if one-direction repeatability looks stable. That is why backlash adjustment provisions and periodic re-verification are worth asking about at purchase, not only after problems appear.</p>
+<p><strong>Q: Can the CNC control compensate for rotary table errors instead of mechanical adjustment?</strong>
+A: Partly. Systematic errors that repeat at each angle can be mapped and corrected in the control, and many machines carry backlash compensation parameters. Random scatter, which is what repeatability measures, cannot be compensated because it does not repeat. When compensation is used, the acceptance test should be run at angles different from the compensation points so the result reflects real performance.</p>
+<p><strong>Q: Should I trust an accuracy value measured on the table alone or after it is mounted on my machine?</strong>
+A: Both have value, but they answer different questions. A bench test shows what the table can do. After mounting, the result also includes alignment to the machine, the controller, and the thermal environment of your shop. For critical work, an on-machine check after installation gives the number that actually applies to your parts.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Repeatability tells you how consistently a rotary table returns to an angle. Accuracy tells you how close that angle is to the one you commanded, anywhere in the revolution. If your features depend on the relationship between several angles, the accuracy and reversal figures decide whether the table fits. If you revisit the same positions and can calibrate out offsets, repeatability carries more weight. In both cases, convert the arc seconds into microns at your working radius and ask for the ISO 230-2 test conditions behind the values before comparing quotations.</p>
+<p>On the data sheet for its MINC series gear-coupling index tables, <a href="https://www.tanshing.com/en" target="_blank" rel="noopener noreferrer">TANSHING<svg class="ml-1 inline h-3 w-3 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7"></path><path d="M10 14L21 3"></path><path d="M5 7v14h14v-7"></path></svg></a> lists indexing accuracy (±5 arc seconds) and repeatability (±1 arc second) as separate lines, the distinction this article is about. For its worm-driven tables, the company describes a dual lead worm design in which backlash from long-term wear is taken up by shifting the worm lengthwise (Taiwan patent 098511), a detail that bears directly on the reversal error discussed above.</p>
+<h2 id="references">References</h2>
+<ol>
+<li><a href="https://cdn.standards.iteh.ai/samples/55295/d776741d835544ee85a46c6a55e55719/ISO-230-2-2014.pdf" target="_blank" rel="noopener noreferrer">ISO 230-2:2014 Test code for machine tools, Part 2: Determination of accuracy and repeatability of positioning of numerically controlled axes (preview)<svg class="ml-1 inline h-3 w-3 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7"></path><path d="M10 14L21 3"></path><path d="M5 7v14h14v-7"></path></svg></a>, International Organization for Standardization, 2014</li>
+<li><a href="https://cfmetrologie.edpsciences.org/articles/metrology/pdf/2019/01/metrology_cim2019_09002.pdf" target="_blank" rel="noopener noreferrer">Position accuracy and repeatability calibration of turn tables by using laser interferometers<svg class="ml-1 inline h-3 w-3 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7"></path><path d="M10 14L21 3"></path><path d="M5 7v14h14v-7"></path></svg></a>, 19th International Congress of Metrology (EDP Sciences), 2019</li>
+<li><a href="https://www.tanshing.com/en/product/minc-cnc-index-table" target="_blank" rel="noopener noreferrer">CNC Index Table (MINC Series)<svg class="ml-1 inline h-3 w-3 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7"></path><path d="M10 14L21 3"></path><path d="M5 7v14h14v-7"></path></svg></a>, TANSHING Accurate Industrial, 2026</li>
+<li><a href="https://www.tanshing.com/en/about/technology" target="_blank" rel="noopener noreferrer">Technology and Design of Rotary Indexing Table<svg class="ml-1 inline h-3 w-3 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7"></path><path d="M10 14L21 3"></path><path d="M5 7v14h14v-7"></path></svg></a>, TANSHING Accurate Industrial, 2026</li>
+</ol>
+</div>
+      
+          <nav class="mt-12 border-t border-slate-200 pt-6">
+            <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+              <div class="sm:w-1/2">
+                <a class="group inline-flex flex-col gap-1 text-sm" href="/knowledge/how-5-axis-universal-machining-centers-support-defense-grade-precision/">
+                      <span class="text-xs font-semibold uppercase tracking-wide text-slate-500">[Previous Article]</span>
+                      <span class="font-semibold text-slate-900 group-hover:text-blue-600">How 5-Axis Universal Machining Centers Support Defense-Grade Precision</span>
+                    </a>
+              </div>
+              <div class="sm:w-1/2 sm:text-right">
+                <a class="group inline-flex flex-col gap-1 text-sm" href="/knowledge/remanufactured-or-new-build-compatible-toner-comparing-carbon-print-quality-and-ip-exposure/">
+                      <span class="text-xs font-semibold uppercase tracking-wide text-slate-500">[Next Articles]</span>
+                      <span class="font-semibold text-slate-900 group-hover:text-blue-600">Remanufactured or New-Build Compatible Toner? Comparing Carbon, Print Quality and IP Exposure</span>
+                    </a>
+              </div>
+            </div>
+          </nav>
+        
+    </article>
+    <aside class="hidden lg:block sticky top-24 h-fit">
+      <p class="text-sm font-semibold">Table of Contents</p>
+      <ul class="mt-2 space-y-2">
+          <li>
+            <a data-toc-link="what-each-number-actually-measures" class="hover:text-blue-600" href="#what-each-number-actually-measures">What Each Number Actually Measures</a>
+          </li>
+          <li>
+            <a data-toc-link="converting-arc-seconds-into-microns-at-the-part" class="hover:text-blue-600" href="#converting-arc-seconds-into-microns-at-the-part">Converting Arc Seconds into Microns at the Part</a>
+          </li>
+          <li>
+            <a data-toc-link="which-number-governs-which-job" class="hover:text-blue-600" href="#which-number-governs-which-job">Which Number Governs Which Job</a>
+          </li>
+          <li>
+            <a data-toc-link="how-the-numbers-are-verified" class="hover:text-blue-600" href="#how-the-numbers-are-verified">How the Numbers Are Verified</a>
+          </li>
+          <li>
+            <a data-toc-link="faq" class="hover:text-blue-600" href="#faq">FAQ</a>
+          </li>
+          <li>
+            <a data-toc-link="conclusion" class="hover:text-blue-600" href="#conclusion">Conclusion</a>
+          </li>
+          <li>
+            <a data-toc-link="references" class="hover:text-blue-600" href="#references">References</a>
+          </li></ul>
+    </aside>
+  </div>
+</main>
+
+    </div>
+    
+    <footer class="border-t border-slate-200 bg-white">
+      <div class="mx-auto max-w-7xl px-2 py-12 sm:px-3 lg:px-4">
+        <div class="grid gap-8 md:grid-cols-[minmax(0,1.2fr)_minmax(0,2fr)]">
+          <div class="space-y-4">
+            <a class="flex items-center gap-3" href="/" aria-label="Back to home">
+              <img class="h-10 w-auto" src="/assets/images/Stacked%20Logo%20-%20Transparent.png" alt="Manufacturing Insights Hub logo">
+              <div>
+                <p class="text-sm font-semibold">Manufacturing Insights Hub</p>
+                <p class="text-xs text-slate-500">Your Gateway to Manufacturing Insights and Innovations</p>
+              </div>
+            </a>
+          </div>
+          <div class="grid gap-8 md:grid-cols-2">
+            <div class="space-y-3">
+              <p class="text-xs font-semibold uppercase tracking-[0.25em] text-slate-400">Categories</p>
+              <nav class="grid gap-2"><a class="text-sm text-slate-600 hover:text-blue-600" href="/exhibition/">Exhibition</a><a class="text-sm text-slate-600 hover:text-blue-600" href="/firm-news/">Firm News</a><a class="text-sm text-slate-600 hover:text-blue-600" href="/knowledge/">Knowledge</a><a class="text-sm text-slate-600 hover:text-blue-600" href="/market-trends/">Market Trends</a></nav>
+            </div>
+            
+        <div class="space-y-3">
+          <p class="text-xs font-semibold uppercase tracking-[0.25em] text-slate-400">Exhibition</p>
+          <nav class="grid gap-2"><a class="text-sm text-slate-600 hover:text-blue-600" href="/exhibition/asia/">Asia</a><a class="text-sm text-slate-600 hover:text-blue-600" href="/exhibition/americas/">Americas</a><a class="text-sm text-slate-600 hover:text-blue-600" href="/exhibition/europe/">Europe</a><a class="text-sm text-slate-600 hover:text-blue-600" href="/exhibition/africa/">Africa</a><a class="text-sm text-slate-600 hover:text-blue-600" href="/exhibition/middle-east/">Middle East</a><a class="text-sm text-slate-600 hover:text-blue-600" href="/exhibition/oceania/">Oceania</a></nav>
+        </div>
+      
+          </div>
+        </div>
+        <p class="mt-10 text-xs text-slate-400">Copyright © Manufacturing Insights Hub. All rights reserved.</p>
+        <p class="mt-2 text-xs text-slate-400">Relative Platform of <a class="underline hover:text-blue-600" href="https://www.market-prospects.com/">Market Prospects</a>.</p>
+      </div>
+    </footer>
+  
+    <div
+      id="search-modal"
+      class="fixed inset-0 z-50 hidden overscroll-contain"
+      data-search-modal
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="search-modal-title"
+    >
+      <button
+        class="absolute inset-0 bg-slate-950/40"
+        type="button"
+        data-search-overlay
+        aria-label="Close search"
+      ></button>
+      <div class="relative mx-auto flex min-h-full max-w-2xl items-center justify-center px-6">
+        <div class="flex max-h-[calc(100vh-6rem)] w-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-xl">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-xs uppercase tracking-[0.3em] text-slate-400">Search</p>
+              <h2 class="mt-2 text-xl font-semibold" id="search-modal-title">
+                Find a Report or Vendor
+              </h2>
+            </div>
+            <button
+              class="rounded-full border border-slate-300 px-3 py-1 text-xs uppercase tracking-[0.2em] transition-colors duration-200 hover:border-blue-600 hover:text-blue-600"
+              data-search-close
+              type="button"
+            >
+              Close
+            </button>
+          </div>
+          <input
+            class="mt-6 w-full rounded-xl border border-slate-300 px-4 py-3 text-sm"
+            type="search"
+            name="search"
+            autocomplete="off"
+            placeholder="Search by company, category, or keyword… e.g. gearboxes"
+            data-search-input
+            aria-label="Search reports and vendors"
+          />
+          <p
+            class="mt-3 text-xs uppercase tracking-[0.2em] text-slate-400"
+            data-search-count
+            aria-live="polite"
+          ></p>
+          <ul class="mt-6 min-h-0 flex-1 space-y-4 overflow-y-auto pr-2" data-search-results></ul>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/assets/search.61597a69ffdc.js" defer></script>
+    <script src="/assets/nav.8431637c67e5.js" defer></script>
+    <script src="/assets/toc.168ce7a6341d.js" defer></script>
+    <script src="/assets/carousel.429be3078b2d.js" defer></script>
+  </body>
+</html>
