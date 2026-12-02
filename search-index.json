@@ -1,5 +1,180 @@
 [
   {
+    "title": "Battery Passport 2027: Questions Battery Buyers Should Ask Suppliers",
+    "description": "Learn what EV, e-bike and industrial battery buyers should ask suppliers now to prepare for the EU Battery Passport requirements taking effect in 2027.",
+    "category": "Market Trends",
+    "subcategory": "",
+    "path": "/market-trends/battery-passport-2027-questions-battery-buyers-should-ask-suppliers/"
+  },
+  {
+    "title": "CBAM 2026: What Steel & Aluminum Suppliers Must Provide EU Buyers",
+    "description": "Learn what steel and aluminum component suppliers need to provide EU buyers under CBAM 2026, including emissions data, verification, CN codes, precursors, and carbon-price evidence.",
+    "category": "Market Trends",
+    "subcategory": "",
+    "path": "/market-trends/cbam-2026-what-steel-aluminum-suppliers-must-provide-eu-buyers/"
+  },
+  {
+    "title": "5 Million Factory Robots: What Component Suppliers Need to Know",
+    "description": "More than five million industrial robots are now operating worldwide. Explore what rising automation means for component demand, reliability, aftermarket support, regional sourcing, safety, and connectivity.",
+    "category": "Market Trends",
+    "subcategory": "",
+    "path": "/market-trends/5-million-factory-robots-what-component-suppliers-need-to-know/"
+  },
+  {
+    "title": "JIMTOF 2026 in Tokyo: Dates, Halls and How Machine Tool Buyers Should Plan the Visit",
+    "description": "JIMTOF 2026 runs October 26 to 31 at Tokyo Big Sight. Dates, admission, the smaller hall layout, what the 2024 show looked like and how buyers can plan.",
+    "category": "Exhibition",
+    "subcategory": "Asia",
+    "path": "/exhibition/asia/jimtof-2026-in-tokyo-dates-halls-and-how-machine-tool-buyers-should-plan-the-visit/"
+  },
+  {
+    "title": "From Farm to B2B: EcoPalf's Pineapple Leaf Fiber and Taiwan's National Strategy for Sustainable Textiles",
+    "description": "Taiwan-based EcoPalf is scaling pineapple leaf fiber (PALF) as a water-saving, low-carbon alternative to cotton and recycled polyester. Backed by Taiwan's 2026 Textile Integrated Marketing Plan, the company is positioning PALF for global B2B buyers in fashion, footwear, and home textiles.",
+    "category": "Firm News",
+    "subcategory": "",
+    "path": "/firm-news/from-farm-to-b2b-ecopalfs-pineapple-leaf-fiber-and-taiwans-national-strategy-for-sustainable-textiles/"
+  },
+  {
+    "title": "Fuel Injector Cleaner vs. Fuel System Cleaner: Key Differences",
+    "description": "Learn how fuel injector cleaner differs from fuel system cleaner, what each one targets, how GDI changes cleaning needs, and how to choose the right treatment.",
+    "category": "Knowledge",
+    "subcategory": "",
+    "path": "/knowledge/fuel-injector-cleaner-vs-fuel-system-cleaner-key-differences/"
+  },
+  {
+    "title": "EUDR Starts on 30 December 2026: What Buyers of Rubber, Wood and Other Covered Products From Asia Need in Hand",
+    "description": "The EU Deforestation Regulation applies to large and medium operators from 30 December 2026. What changed in 2025 and 2026, and what OEM buyers must collect.",
+    "category": "Knowledge",
+    "subcategory": "",
+    "path": "/knowledge/eudr-starts-on-30-december-2026-what-buyers-of-rubber-wood-and-other-covered-products-from-asia-need-in-hand/"
+  },
+  {
+    "title": "Remanufactured or New-Build Compatible Toner? Comparing Carbon, Print Quality and IP Exposure",
+    "description": "Remanufactured and new-build compatible toner cartridges differ in carbon footprint, quality control, supply stability and patent exposure. Here is how to compare them.",
+    "category": "Knowledge",
+    "subcategory": "",
+    "path": "/knowledge/remanufactured-or-new-build-compatible-toner-comparing-carbon-print-quality-and-ip-exposure/"
+  },
+  {
+    "title": "Rotary Table Indexing Accuracy vs Repeatability: Reading the Spec Sheet Correctly",
+    "description": "Indexing accuracy and repeatability on a CNC rotary table measure different errors. See how ISO 230-2 defines each, how they convert to microns, and how to verify them.",
+    "category": "Knowledge",
+    "subcategory": "",
+    "path": "/knowledge/rotary-table-indexing-accuracy-vs-repeatability-reading-the-spec-sheet-correctly/"
+  },
+  {
+    "title": "EU PPWR 2026: How Packaging Machinery Must Adapt",
+    "description": "Learn how EU PPWR requirements on recyclability, recycled content, reuse, packaging minimisation and single-use plastics will influence packaging machinery design from 2026 toward 2030.",
+    "category": "Market Trends",
+    "subcategory": "",
+    "path": "/market-trends/eu-ppwr-2026-how-packaging-machinery-must-adapt/"
+  },
+  {
+    "title": "Machine Tool Orders in 2026: Japan and the US Surge While Europe Splits",
+    "description": "Machine tool orders are up sharply in Japan and the US in 2026, while Germany recovers slowly and Italy falls. Which regions and industries drive demand.",
+    "category": "Market Trends",
+    "subcategory": "",
+    "path": "/market-trends/machine-tool-orders-in-2026-japan-and-the-us-surge-while-europe-splits/"
+  },
+  {
+    "title": "How 5-Axis Universal Machining Centers Support Defense-Grade Precision",
+    "description": "A practical guide to 5-axis universal machining centers for defense parts, from repeatability and setup control to lightweight structures and supplier evidence.",
+    "category": "Knowledge",
+    "subcategory": "",
+    "path": "/knowledge/how-5-axis-universal-machining-centers-support-defense-grade-precision/"
+  },
+  {
+    "title": "How to Choose a Rubber Calendering Machine | Buyer's Guide",
+    "description": "A practical guide to choosing a rubber calendering machine by capacity, gauge control, roll configuration, speed, drive system, and rubber compound.",
+    "category": "Knowledge",
+    "subcategory": "",
+    "path": "/knowledge/how-to-choose-a-rubber-calendering-machine-buyers-guide/"
+  },
+  {
+    "title": "How to Specify Custom Worm Gears: A Practical Guide to Ratio, Torque, Efficiency, and OEM RFQs",
+    "description": "Learn how to select and specify custom worm gears with confidence. This practical guide covers operating principles, ratio and torque sizing, efficiency factors, materials, space limits, and an OEM specification checklist.",
+    "category": "Knowledge",
+    "subcategory": "",
+    "path": "/knowledge/how-to-specify-custom-worm-gears-a-practical-guide-to-ratio-torque-efficiency-and-oem-rfqs/"
+  },
+  {
+    "title": "Global Instant & Dried Noodle Packaging Trends 2026–2030: Smarter Materials, Automation, and Rice Noodle Packaging Machines",
+    "description": "Explore the key instant and dried noodle packaging trends shaping 2026–2030, from recyclable films and automation to sealing technology and rice noodle packaging machine selection.",
+    "category": "Market Trends",
+    "subcategory": "",
+    "path": "/market-trends/global-instant-dried-noodle-packaging-trends-20262030-smarter-materials-automation-and-rice-noodle-packaging-machines/"
+  },
+  {
+    "title": "Sustainable Seaweed Sourcing: Why It Matters for Nutraceutical Brands",
+    "description": "A practical guide to sustainable seaweed sourcing, traceability, and responsible harvesting for nutraceutical brands evaluating Oligo Fucoidan and other marine ingredients.",
+    "category": "Market Trends",
+    "subcategory": "",
+    "path": "/market-trends/sustainable-seaweed-sourcing-why-it-matters-for-nutraceutical-brands/"
+  },
+  {
+    "title": "From Capsule Filling to Quality Inspection: Five Keys to Building a Flexible Pharmaceutical Packaging Line",
+    "description": "A practical guide to designing a flexible capsule packaging line, covering filling stability, powder characteristics, inspection, downstream integration, automation choices, validation, and supplier evaluation.",
+    "category": "Knowledge",
+    "subcategory": "",
+    "path": "/knowledge/from-capsule-filling-to-quality-inspection-five-keys-to-building-a-flexible-pharmaceutical-packaging-line/"
+  },
+  {
+    "title": "TIMTOS 2027 Preview: What Global Buyers Should Look for in AI-Driven Manufacturing",
+    "description": "An exhibition preview for sourcing and automation leaders on how TIMTOS 2027 translates 2026–2028 trends in AI, robotics, and digital ecosystems into bankable production investments.",
+    "category": "Exhibition",
+    "subcategory": "Asia",
+    "path": "/exhibition/asia/timtos-2027-preview-what-global-buyers-should-look-for-in-ai-driven-manufacturing/"
+  },
+  {
+    "title": "Collet Chucks vs. Shrink Fit vs. Hydraulic Tool Holders: A Comprehensive Comparison for CNC Machining",
+    "description": "Compare collet chucks, shrink fit holders, and hydraulic tool holders by clamping force, runout, setup time, cost, and suitability for CNC machining.",
+    "category": "Knowledge",
+    "subcategory": "",
+    "path": "/knowledge/collet-chucks-vs-shrink-fit-vs-hydraulic-tool-holders-a-comprehensive-comparison-for-cnc-machining/"
+  },
+  {
+    "title": "High-Voltage Capacitor Solutions for Offshore Wind Power Converters",
+    "description": "Learn how to select high-voltage capacitors for offshore wind power converters based on humidity, salt exposure, voltage stress, temperature, and maintenance requirements.",
+    "category": "Knowledge",
+    "subcategory": "",
+    "path": "/knowledge/high-voltage-capacitor-solutions-for-offshore-wind-power-converters/"
+  },
+  {
+    "title": "How to Choose the Right Elastomer for High-Temperature Industrial Applications: EPDM vs. FKM vs. Silicone",
+    "description": "Compare EPDM, FKM, and Silicone for high-temperature applications based on temperature capability, chemical resistance, mechanical properties, and cost considerations.",
+    "category": "Knowledge",
+    "subcategory": "",
+    "path": "/knowledge/how-to-choose-the-right-elastomer-for-high-temperature-industrial-applications-epdm-vs-fkm-vs-silicone/"
+  },
+  {
+    "title": "The Future of the ICE Aftermarket: Why Valve Stem Seals Remain a High-Demand Component",
+    "description": "Explore how aging vehicle fleets, gradual EV adoption, and hybrid growth continue to support aftermarket demand for valve stem seals and other ICE engine components.",
+    "category": "Market Trends",
+    "subcategory": "",
+    "path": "/market-trends/the-future-of-the-ice-aftermarket-why-valve-stem-seals-remain-a-high-demand-component/"
+  },
+  {
+    "title": "Why Replacement Plumbing Parts Can Be an Opportunity for Online Sellers",
+    "description": "Explore why replacement plumbing parts suit online sales and how clear compatibility data, specifications, and product listings can support better purchasing decisions.",
+    "category": "Market Trends",
+    "subcategory": "",
+    "path": "/market-trends/why-replacement-plumbing-parts-can-be-an-opportunity-for-online-sellers/"
+  },
+  {
+    "title": "7GG, 10GG and 12GG Knitwear: What Brands Need to Know About Knit Gauge",
+    "description": "A practical guide to understanding 7GG, 10GG and 12GG knitwear, including how gauge relates to stitch density, yarn selection, fabric character, product positioning and sampling decisions.",
+    "category": "Knowledge",
+    "subcategory": "",
+    "path": "/knowledge/7gg-10gg-and-12gg-knitwear-what-brands-need-to-know-about-knit-gauge/"
+  },
+  {
+    "title": "How to Specify a Transmission Oil Pump Vane: A Buyer's Checklist",
+    "description": "A practical checklist for engineers and purchasing teams specifying transmission oil pump vanes for MHEV and other automotive applications.",
+    "category": "Knowledge",
+    "subcategory": "",
+    "path": "/knowledge/how-to-specify-a-transmission-oil-pump-vane-a-buyers-checklist/"
+  },
+  {
     "title": "Four-Post Lift Structural Certification and Safety Standards for Commercial Garages",
     "description": "What ANSI/ALI ALCTV and CE/EN 1493 certification actually verify on a four-post lift, and what documentation garage owners should request before buying.",
     "category": "Knowledge",
