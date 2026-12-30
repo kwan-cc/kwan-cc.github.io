@@ -1,6 +1,7 @@
 ---
 title: "Medical Power Supply Comparison - AC to DC vs DC to DC, Open Frame vs Enclosed"
-description: "When selecting a **medical power supply**, engineers and procurement teams often face a fundamental question: which architecture and form factor will best support their application? The decision goes far beyond voltage and current ratings. It requires careful consideration of safety standards, design limitations, efficiency requirements, and long-term reliability."
+meta_title: "Medical Power Supply Comparison - AC to DC vs DC to DC, Open Frame vs Enclosed | Manufacturing Insights Hub"
+description: "Compare medical AC-DC and DC-DC supplies, open-frame and enclosed formats, and the isolation, leakage, cooling, and IEC 60601-1 checks OEMs should make."
 date: 2025-10-01
 ---
 
@@ -9,97 +10,139 @@ date: 2025-10-01
 
 ![Medical Power supply](https://www.edac.com.tw/storage/media/solutions/medical-app.jpg)
 
-When selecting a **medical power supply**, engineers and procurement teams often face a fundamental question: which architecture and form factor will best support their application? The decision goes far beyond voltage and current ratings. It requires careful consideration of safety standards, design limitations, efficiency requirements, and long-term reliability.
+Choosing a medical power supply involves two separate decisions: **power-conversion architecture** and **physical form factor**.
 
-This article examines the most widely used options—**AC-DC vs. DC-DC converters** and **Open Frame vs. Enclosed power supplies**—highlighting their characteristics, trade-offs, and typical use cases to guide better decision-making in medical device design and procurement.
+An AC-DC supply converts AC input into DC power for the equipment. A DC-DC converter converts an existing DC bus to another voltage; it provides galvanic isolation only when it uses an isolated design. Open-frame and enclosed describe how a power supply is packaged and integrated.
 
----
-
-## Why Compare Power Supply Types?
-
-Medical equipment often has strict requirements regarding:  
-
-- **Electrical isolation** for patient safety  
-- **Compact size** to fit within medical devices  
-- **Low leakage current** to comply with IEC 60601 standards  
-- **Reliability and lifecycle support** for continuous operation  
-
-Choosing the wrong type can lead to compliance issues, overheating, or integration problems. That’s why procurement managers and design engineers frequently search for **comparisons of different medical power supply types**.
-
----
+These choices can be combined in different system designs. None of them alone establishes that a finished medical device complies with applicable safety requirements. This guide compares both decisions, outlines key OEM selection checks, and presents examples of medical power-supply portfolios from EDAC POWER and other manufacturers.
 
 ## AC-DC vs. DC-DC Medical Power Supplies
 
-Before diving into the technical details, it’s important to understand why the choice between AC-DC and DC-DC power supplies matters for medical devices. Selecting the right type impacts not only the efficiency and size of the equipment, but also its safety, reliability, and overall system design. By examining their characteristics, advantages, and limitations, engineers and procurement teams can make informed decisions that align with both operational requirements and regulatory standards.
+The first question is where the equipment gets its power. If it connects to an AC source, the design needs an AC-DC stage. If it already has a DC bus, a DC-DC converter may provide the voltage or isolation required by downstream circuits.
 
-### Comparison of AC-DC and DC-DC Medical Power Supply
+| Selection factor | AC-DC power supply | DC-DC converter |
+|---|---|---|
+| Input | AC source, such as mains power | An existing DC bus, such as a battery or upstream power supply |
+| Main role | Converts AC input into a DC output or internal DC bus | Converts one DC voltage to another |
+| Common design use | Equipment that must operate from an AC source | Equipment that already has a DC bus and needs additional voltage conversion |
+| Isolation | Evaluate the supply’s documented insulation and ratings in the system context | Galvanic isolation is present only in isolated DC-DC designs |
+| Key checks | Input range, grounding, leakage current, output requirements, cooling, and approvals | DC-bus range, output requirements, isolation rating if needed, leakage current, cooling, and approvals |
 
-| Aspect           | AC-DC                                                                                           | DC-DC                                                                                            |
-| ---------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| **Input Source** | Direct from AC mains (90–264V AC typical)                                                       | Low-voltage DC bus (e.g., 12V, 24V, 48V)                                                         |
-| **Use Case**     | Standalone equipment powered by wall sockets or hospital AC infrastructure                      | Systems already using DC buses, or requiring isolation between circuits                          |
-| **Advantages**   | • Direct connection to mains  <br> • Often higher power ratings <br> • Simplifies system design | • Compact size <br> • Excellent isolation <br> • Flexible voltage conversion (step-up/step-down) |
-| **Limitations**  | • Bulkier <br> • Generates more heat <br> • Stricter leakage current control required           | • Requires upstream AC-DC conversion <br> • Usually lower power capacity                         |
+### When to Use an AC-DC Power Supply
 
-**Key Takeaway:**  
-- **AC-DC supplies** are the entry point when converting from wall power.  
-- **DC-DC converters** are often used downstream, when voltage regulation, galvanic isolation, or compact integration is required.
+An AC-DC medical power supply is a starting point when equipment must operate from an AC source. Its input range, output rails, grounding arrangement, leakage current, cooling method, and safety documentation must match the intended device and installation.
 
----
+A medical-rated AC-DC supply can provide part of the protection required by the overall system. The required protection depends on the equipment design and intended use, so a “medical grade” label should not be treated as proof of finished-device compliance.
 
-After considering the differences between AC-DC and DC-DC power supplies, the next important factor in selecting a medical power supply is its physical form factor and enclosure type. Just as the electrical architecture affects system performance, the choice between an Open Frame or Enclosed design influences safety, cooling, integration, and compliance.
+### When to Use a DC-DC Converter
 
-## Open Frame vs. Enclosed Power Supplies
+A DC-DC converter is used when the system already has a DC source and needs a different voltage. For example, an equipment design may use one DC bus for its main power stage and additional converters for lower-voltage circuits.
 
-| Aspect | Open Frame | Enclosed |
-|--------|------------|----------|
-| **Construction** | Exposed PCB with minimal housing | Encased in metal or plastic enclosure |
-| **Cooling** | Relies on system airflow or external fans | Often includes built-in fan or natural convection |
-| **Size & Weight** | Lighter and more compact | Slightly bulkier due to casing |
-| **Safety** | Requires careful system integration to ensure protection | Provides built-in shielding and touch-safe design |
-| **Applications** | Portable or embedded devices where system handles cooling and shielding | Standalone units or equipment needing added robustness |
+Check whether the selected converter is **isolated** or **non-isolated**. An isolated DC-DC converter can provide a galvanic isolation barrier when its design and ratings are suitable. A non-isolated converter changes voltage without creating that barrier.
 
-**Key Takeaway:**  
-- **Open frame designs** are attractive for OEMs integrating supplies inside controlled enclosures.  
-- **Enclosed supplies** simplify compliance and provide ready-to-use safety protections.
+Some architectures place the required protection barrier in an upstream AC-DC supply; others add an isolated DC-DC stage downstream. The correct arrangement depends on the complete system’s insulation and leakage-current paths, not simply on whether a component is called a DC-DC converter. [TDK-Lambda’s medical power-supply guide](https://www.emea.lambda.tdk.com/il/KB/Medical-Selection-Guide.pdf) describes examples of protection barriers arranged across a finished system.
 
----
+## Open-Frame vs. Enclosed Power Supplies
 
-## Trade-Offs to Consider
+Open-frame and enclosed describe the supply’s physical construction. They are a separate choice from AC-DC vs. DC-DC: first identify the required power architecture, then choose a format that fits the equipment’s mechanical and thermal design.
 
-After reviewing the characteristics of AC-DC versus DC-DC power supplies and the differences between Open Frame and Enclosed designs, it becomes clear that selecting a medical power supply is not a one-size-fits-all decision. Each choice involves trade-offs between electrical architecture, physical design, safety, and regulatory compliance. When choosing between AC-DC, DC-DC, open frame, or enclosed types, consider these trade-offs:
+| Selection factor | Open-frame power supply | Enclosed power supply |
+|---|---|---|
+| Construction | A module without a complete outer housing of its own | A module supplied with its own housing |
+| Integration | Typically installed inside a larger piece of equipment | The housing may simplify mechanical integration when it fits the equipment |
+| Protection | The OEM must account for protection and accessibility in the finished equipment | The housing provides a physical enclosure, but does not by itself establish medical safety compliance |
+| Cooling | Depends on the model and installation; check airflow and derating requirements | Depends on the model and installation; a housing does not guarantee a particular cooling method |
+| Best fit | Designs where the OEM controls the surrounding enclosure and integration | Designs where the supplied housing suits the device’s mechanical and service requirements |
 
-1. **System Architecture** – Does the device run directly from AC mains, or is there already a DC bus?  
-2. **Size vs. Safety** – Is space-saving more critical than built-in protection?  
-3. **Cooling Strategy** – Can the device provide airflow, or should the PSU handle it independently?  
-4. **Certification Path** – Will an open frame supply complicate IEC 60601 certification compared to an enclosed model?
+An external AC-DC adapter is another form factor. It is different from an open-frame module or a built-in enclosed supply, so compare it separately when considering installation, cabling, power rating, and use environment.
 
----
+### When to Use an Open-Frame Supply
 
-## Typical Applications of Medical Power Supplies
+An open-frame supply may suit equipment where the OEM has space and design control to integrate the module inside the finished device. Before selection, confirm mounting, airflow, clearances, protection from contact, and the supply’s operating limits under the expected ambient temperature.
 
-Medical power supplies are used across a wide range of devices, each with specific requirements for voltage, isolation, size, and safety. The following examples illustrate how different types of power supplies are typically applied in real-world medical equipment:
+### When to Use an Enclosed Supply
 
-- **AC-DC, Enclosed:** MRI machines, dialysis systems, and stationary monitors often require robust, fully enclosed AC-DC power supplies to handle higher power loads, provide built-in safety protection, and simplify regulatory compliance.
-    
-- **AC-DC, Open Frame:** Devices like ventilators, surgical lighting systems, and diagnostic equipment may use open frame AC-DC supplies when the system itself provides protection and airflow, allowing more compact integration.
-    
-- **DC-DC, Enclosed:** Isolated patient monitoring systems and imaging control modules benefit from DC-DC enclosed supplies that provide reliable voltage regulation and enhanced isolation in a self-contained unit.
-    
-- **DC-DC, Open Frame:** Wearable or portable medical devices, as well as handheld diagnostic tools, often rely on DC-DC open frame power supplies for their compact size, flexibility, and ease of integration within limited space.
+An enclosed supply may simplify mechanical integration when its housing, mounting, connectors, and dimensions fit the product. Verify the exact model’s documentation. “Enclosed” does not automatically mean touch-safe, sealed against dust or moisture, or certified for a particular medical application.
 
-By connecting the supply type to actual device applications, decision-makers can better assess which configuration fits both performance and safety requirements.
+For either format, select cooling based on the model’s datasheet and installation conditions. Do not assume that open-frame means forced-air cooling or that an enclosed unit includes a fan.
 
----
-## Reliable Medical Power Solutions: EDAC POWER Electronics
-Medical companies seeking high-quality and reliable medical power supplies can turn to **[EDAC POWER Electronics Co., Ltd](https://www.edac.com.tw/en)**, a seasoned provider with more than 25 years of experience, specializing in solutions for critical healthcare devices. EDAC POWER offers a comprehensive range of **[AC-DC medical power supplies](https://www.edac.com.tw/en/product-categories/medical-ac-dc-power-supply)**  in both open-frame and enclosed types, designed to meet strict safety standards and regulatory requirements. Their expertise extends to devices such as **[CPAP machines and oxygen concentrators](https://www.edac.com.tw/en/applications/cpap-and-oxygen-concentrator-power)**, delivering power modules that ensure efficient operation, compact integration, and long-term reliability. By leveraging EDAC POWER’s solutions, you can confidently select power supplies that meet both performance and compliance needs.
+## Medical Safety and System-Level Compliance
 
-## Final Thoughts
+IEC 60601-1 sets general requirements for the basic safety and essential performance of medical electrical equipment. The IEC notes that collateral or particular standards may supplement or modify those requirements, and that IEC 60601-1 should not be used alone where a particular standard applies. [See the IEC 60601-1 overview](https://webstore.iec.ch/en/publication/67497).
 
-There is no universal “best” choice in medical power supplies. Instead, the selection depends on **application environment, regulatory constraints, and long-term maintenance needs**. By understanding the differences between AC-DC vs. DC-DC and open frame vs. enclosed types, you can make informed decisions that balance **safety, performance, and cost**.
+Before selecting a supply, determine which requirements apply to the finished equipment and its intended use. The engineering review may need to address:
 
----
+- Whether the equipment has an applied part, and which applied-part classification applies
+- The required Means of Protection for the patient and operator, including MOPP or MOOP where applicable
+- Earth, enclosure or touch, and patient leakage-current paths
+- Insulation barriers, grounding, and the equipment’s Class I or Class II design
+- Normal and single-fault operating conditions
+- Applicable electromagnetic compatibility requirements, including [IEC 60601-1-2](https://webstore.iec.ch/en/publication/67554) where relevant
 
-### References  
-- [IEC 60601-1 Standard Overview – IEC](https://www.iec.ch/dyn/www/f?p=103:23:0)  
-- [Medical Power Supply Selection Guide – CUI Inc.](https://www.cui.com/catalog/power-supplies/medical-power-supplies)  
+A power supply is a component of medical electrical equipment; its specifications do not by themselves establish compliance for the finished device. Review how the supply connects to the rest of the system, and assess the complete equipment against the standards that apply to its market and use. [Murata’s medical power-supply guide](https://article.murata.com/en-us/article/considerations-in-choosing-a-medical-ac-dc-power-supply) discusses applied parts, protection levels, and leakage-current considerations in the system context.
+
+## OEM Medical Power-Supply Selection Checklist
+
+Use this checklist when comparing candidate models:
+
+1. **Define the input and output.** Record the source type, input range, required output voltage and current, operating modes, and any startup or peak-load needs.
+2. **Map the system architecture.** Identify where AC-DC conversion occurs, which DC buses already exist, and whether a DC-DC stage must provide isolation.
+3. **Set the protection requirements.** Determine the applicable applied-part, MOPP/MOOP, leakage-current, grounding, and insulation requirements for the finished equipment.
+4. **Choose the form factor.** Check dimensions, mounting, connectors, enclosure design, access protection, and service requirements.
+5. **Check thermal and electrical limits.** Review the model’s derating curves, cooling method, operating temperature, efficiency, and output specifications under the expected installation conditions.
+6. **Verify model-specific documentation.** Confirm the exact model’s approvals, standard editions, safety documents, and manufacturer datasheet. Do not rely on a family-level label when selecting a specific part.
+7. **Assess supplier support.** Confirm lifecycle availability, change notification, lead time, and documentation support for the expected production period.
+8. **Evaluate the finished equipment.** Include the power supply in the complete device’s safety and EMC evaluation.
+
+## Medical Power-Supply Manufacturer Examples
+
+The following profiles summarize information published on each manufacturer’s portfolio pages. They are **examples for supplier discovery, not a performance ranking or a direct comparison of equivalent models**. Published ranges may cover different product types, and certifications vary by model. Confirm each candidate using its current datasheet and safety documentation.
+
+| Manufacturer | Portfolio information published by the manufacturer | What OEMs should verify |
+|---|---|---|
+| [EDAC POWER](https://www.edac.com.tw/en/product-categories/medical-ac-dc-power-supply) | EDAC lists external medical adapters from 4.5 W to 500 W and open-frame modules from 30 W to 500 W. Its application page gives example form factors including 2.85 × 1.72 in., 2 × 3 in., 2 × 4 in., and 3 × 5 in. The company lists applications such as ultrasound, diagnostic systems, CPAP machines, ventilators, dental tools, medical tablets, hospital beds, and monitoring equipment. Its medical pages also describe GaN-based designs. | Confirm the exact model’s input range, output, form factor, certification, and applicable IEC 60601-1 / IEC 60601-1-2 editions. EDAC’s page lists a 6 W external adapter example, model EM1005AYZT, with 100–240 VAC input and specific standard editions; this applies to that listed model, not automatically to the whole range. |
+| [TDK-Lambda](https://www.emea.lambda.tdk.com/de-en/landing/lp-on/1) | TDK-Lambda describes a medical portfolio with AC-DC supplies, DC-DC converters, filters, modular and configurable options, open-frame and enclosed products, and custom designs. Its page states a portfolio range of 3 W to 2,000 W and up to 18 outputs. | Identify the exact product family and whether the supply is medical-certified for the intended role. Review the model’s isolation, leakage-current, EMC, thermal, and end-system documentation. |
+| [MEAN WELL](https://medical.meanwell.com/about.aspx) | MEAN WELL describes medical AC-DC external adapters, enclosed and configurable supplies, PCB types, and DC-DC modules. Its medical portfolio page states a range of 1 W to 1,200 W across more than 80 series and 500 models. | Compare the individual series rather than applying one portfolio-level certification statement to every model. Check output, MOPP/MOOP, leakage current, form factor, derating, and approvals. |
+| [XP Power](https://www.xppower.com/applications/medical-power-supplies) | XP Power lists medical external supplies from 6 W to 450 W, AC-DC supplies from 3 W to 30 kW, and DC-DC converters from 1 W to 40 W. Its page describes several cooling options and DC-DC products with different MOPP levels. | Compare models within the same use case and rating range. Confirm the specific product’s classification, cooling conditions, EMC documentation, isolation, and system-level requirements. |
+
+The figures and feature descriptions above are taken from the manufacturers’ own websites. They are useful for identifying candidate product families, but they are not independent test results. Product pages can also change; recheck the manufacturer’s current documentation before publication or procurement. [EDAC’s medical power application page](https://www.edac.com.tw/en/applications/medical-power), [TDK-Lambda’s portfolio page](https://www.emea.lambda.tdk.com/de-en/landing/lp-on/1), [MEAN WELL’s medical portfolio page](https://medical.meanwell.com/about.aspx), and [XP Power’s medical power page](https://www.xppower.com/applications/medical-power-supplies) provide starting points for product research.
+
+## Frequently Asked Questions
+
+### Does every DC-DC converter provide isolation?
+
+No. Only an isolated DC-DC design provides a galvanic isolation barrier. Verify the exact model’s construction, ratings, approvals, and role in the system.
+
+### Does an enclosed power supply automatically meet medical safety requirements?
+
+No. The enclosure is a packaging feature. Compliance depends on the supply’s documented ratings and how it is integrated into and evaluated as part of the finished equipment.
+
+### Which is better for a medical device: AC-DC or DC-DC?
+
+Neither is universally better. AC-DC converts an AC input to DC; DC-DC is used when a DC source is already available. Some systems use both stages.
+
+### Which is better for an OEM: open-frame or enclosed?
+
+Choose based on the equipment’s mechanical integration, protection, cooling, and service requirements. The format alone does not determine electrical safety or certification.
+
+### How should OEMs compare medical power-supply suppliers?
+
+Start with the same requirements for each candidate: input and output ratings, form factor, applicable safety standards, MOPP/MOOP, leakage current, cooling, EMC documentation, lifecycle support, and model-specific certifications. Then compare products that serve the same use case.
+
+## Conclusion
+
+There is no single best medical power-supply architecture or form factor for every OEM application. Choose AC-DC or DC-DC based on the system’s input and power architecture. Choose open-frame or enclosed based on the equipment’s integration and thermal design. Then verify the exact model’s documentation and evaluate the complete device against the requirements that apply to its intended use.
+
+For a supplier shortlist, review EDAC POWER, TDK-Lambda, MEAN WELL, and XP Power as portfolio examples. Compare current model-level documentation before making a selection.
+
+## References
+
+- [IEC 60601-1: General requirements for basic safety and essential performance](https://webstore.iec.ch/en/publication/67497)
+- [IEC 60601-1-2: Electromagnetic disturbances—requirements and tests](https://webstore.iec.ch/en/publication/67554)
+- [TDK-Lambda: Selection Guide for Power Supplies for Medical Equipment](https://www.emea.lambda.tdk.com/il/KB/Medical-Selection-Guide.pdf)
+- [Murata: Considerations in Choosing a Medical AC-DC Power Supply](https://article.murata.com/en-us/article/considerations-in-choosing-a-medical-ac-dc-power-supply)
+- [EDAC POWER: Medical AC/DC Power Supply](https://www.edac.com.tw/en/product-categories/medical-ac-dc-power-supply)
+- [EDAC POWER: Medical Power Applications](https://www.edac.com.tw/en/applications/medical-power)
+- [TDK-Lambda: Medical and Healthcare Power Supplies](https://www.emea.lambda.tdk.com/de-en/landing/lp-on/1)
+- [MEAN WELL: Medical Power Supply Portfolio](https://medical.meanwell.com/about.aspx)
+- [XP Power: Medical Power Supplies](https://www.xppower.com/applications/medical-power-supplies)

@@ -1,113 +1,129 @@
 ---
-title: What Is a Low Pressure Spray Gun and How Does It Work?
-description: Learn what a low pressure spray gun is, how it atomizes coatings, how it compares with other spray methods, and why it matters for transfer efficiency and finish control.
+title: What Is a Low Pressure Spray Gun? HVLP Air Cap Pressure?
+description: A low pressure spray gun atomizes at 10 psi or less at the air cap. See how HVLP works, how it compares with LVLP, and what US and UK rules require.
 date: 2026-05-18
+slug: what-is-a-low-pressure-spray-gun-and-how-does-it-work
+---
 ---
 # What Is a Low Pressure Spray Gun and How Does It Work?
 ![](https://i.meee.com.tw/Una2byp.png)
 
-A low pressure spray gun is a coating application tool designed to atomize paint, lacquer, adhesive, or other liquid materials using relatively low air pressure compared with conventional high-pressure air spray systems. Its purpose is not simply to “spray more softly,” but to create a controlled spray pattern that can improve material utilization, reduce overspray, and support more consistent surface finishing when properly matched to the coating and process.
+A low pressure spray gun is an air spray gun that atomizes paint, lacquer or adhesive with a large volume of air at low pressure at the air cap. For HVLP guns, US rules set that pressure at [0.1 to 10 psig (0.7 to 69 kPa)](https://www.law.cornell.edu/cfr/text/40/63.11180). The softer spray puts more coating on the part and less into the air.
 
-Low pressure spray guns are widely discussed in relation to HVLP, or High Volume Low Pressure, technology. In many industrial and finishing contexts, HVLP is the most familiar low-pressure category, although the broader term “low pressure spray gun” may also be used for related air-atomizing designs. Regulatory and technical references commonly define HVLP equipment as operating at low air-cap pressure, often within the 0.1 to 10 psig range measured at the air cap.
-
-Understanding how these spray guns work is useful for manufacturers, coating professionals, and buyers comparing finishing equipment. Their performance depends on fluid delivery, air flow, nozzle geometry, operator technique, and the type of coating being applied. Rather than being universally “better” in every situation, low pressure spray guns offer specific advantages in applications where control, finish quality, and transfer efficiency matter.
+The detail that matters most is where that pressure is measured. Most low pressure guns are fed with shop air at several times the air-cap limit, and passages inside the gun drop the pressure before the air leaves the cap. That cap pressure, together with the volume of air behind it, decides the trade-off every user of these guns works with: finer atomization on one side, more coating on the part on the other.
 
 ## What a Low Pressure Spray Gun Does
 
-At its core, a low pressure spray gun converts a liquid coating into a fine spray and directs that spray toward a surface. In air-atomizing systems, compressed air interacts with the liquid near the nozzle and breaks it into droplets. These droplets form a spray fan that can be adjusted in width, shape, and flow rate depending on the gun design. A technical training reference on compressed-air spray guns describes this basic function as using compressed air to break up material into small droplets and give those droplets direction.
+Every air spray gun does the same basic job: compressed air meets a liquid stream at the nozzle, breaks it into droplets and carries those droplets to the surface. What sets a low pressure gun apart is how hard that air hits the liquid. Conventional air spray guns atomize with high-velocity air; low pressure guns use more air moving more slowly, so droplets arrive with less energy and fewer bounce off the part.
 
-In low pressure designs, the coating is typically atomized with less aggressive air energy than in conventional high-pressure air spray equipment. This can produce a gentler spray cloud, reducing the amount of material that rebounds from the workpiece or drifts away as overspray. The U.S. National Institute for Occupational Safety and Health has noted that HVLP spray guns can significantly reduce paint overspray concentrations compared with conventional spray guns in autobody repair settings.
+"Low pressure" has a specific meaning in regulation. The US federal rule for surface coating at area sources defines HVLP equipment as a gun designed and operated between 0.1 and 10 psig of atomizing air pressure, [measured dynamically at the center of the air cap and at the air horns](https://www.law.cornell.edu/cfr/text/40/63.11180). California's South Coast Air Quality Management District uses the same range and measuring point in [Rule 481](https://www.aqmd.gov/docs/default-source/rule-book/rule-iv/rule-481.pdf). In the UK, statutory guidance for vehicle refinishing sets the HVLP limit in metric terms: a [maximum atomisation pressure of 67.5 kPa](https://assets.publishing.service.gov.uk/media/5a80754740f0b623026939fc/respraying-of-road-vehicles-process-guidance-note-6-34_11_.pdf), or about 9.8 psi.
 
-The term “low pressure” should not be misunderstood as meaning weak performance. These systems can still provide fine atomization and high-quality finishes, especially when the gun, air supply, coating viscosity, and spray distance are properly coordinated. Their value lies in balancing spray quality with reduced waste and more deliberate material placement.
+The measuring point is the part most often misunderstood. A gauge on the gun handle or at the regulator shows inlet pressure, which is always higher than air-cap pressure. A gun can be fed at 30 psi (2 bar) and still be a 10 psi gun at the cap; the same gun turned up past its rated inlet setting stops being one.
 
 ## How a Low Pressure Spray Gun Works
 
-A low pressure spray gun generally works through four interacting stages: air delivery, fluid delivery, atomization, and pattern control.
+A low pressure gun works in four linked steps: air enters and loses pressure, fluid is metered to the nozzle, the air cap atomizes the fluid, and the horns shape the spray. Each step has its own adjustment, and the finish depends on how they are balanced.
 
-First, compressed air enters the spray gun. In a manual gun, this begins when the trigger is pulled. In an automatic spray gun, air signals can actuate internal components without manual operation. One manufacturer’s technical explanation of automatic spray guns notes that compressed air both controls valve opening and supplies the kinetic energy used for atomization.
+**Air enters and loses pressure.** In a compressor-fed gun, shop air enters through the handle and passes through restrictions that lower its pressure while keeping the volume high. One spray gun manual shows the scale: its HVLP version runs at 29 psi (2.0 bar) at the inlet, stays at or below 10 psi (0.7 bar) at the cap, and draws [15.5 scfm (439 L/min)](https://www.manualslib.fr/manual/332584/3M-Graco-50261.html?page=15) of air. Turbine-driven HVLP systems skip the conversion: an electric blower produces high-volume, low-pressure air and sends it through a wide hose, as described in this [HVLP turbine patent](https://patents.google.com/patent/US5284299A/en).
 
-Second, liquid material is delivered to the nozzle. Depending on the system, this may come from a cup, pressure tank, pump, or centralized feed line. The fluid needle and nozzle regulate how much coating exits the gun. Increasing fluid flow generally lays down more material, while reducing flow can help with smaller parts or thinner coatings.
+**Fluid is metered to the nozzle.** Coating reaches the nozzle from a gravity cup, a suction cup, a pressure pot or a pump. A needle valve and the nozzle orifice set the flow. With cup guns the flow is set by the needle alone; with pressure-fed guns the fluid pressure at the pot or pump must also be set to reach the right flow rate.
 
-Third, atomization occurs at or near the air cap. Air passing through small passages around the nozzle shears the liquid stream into droplets. In low pressure systems, the atomization process relies more on controlled air volume and nozzle design than on extremely high impact velocity. This is why HVLP systems are often described as using a relatively high volume of air at low pressure to achieve atomization.
+**The air cap atomizes.** Air leaving the ring around the nozzle shears the fluid stream into droplets. The atomizing pressure decides droplet size. Japanese gun maker Fuso Seiki describes the trade-off for its automatic guns: at about [0.1–0.2 MPa (15–29 psi)](https://www.fusoseiki.co.jp/en/column/knowledge/223.html) droplets are fine and the surface smooth, but more particles drift away; at about 0.02–0.05 MPa (3–7 psi) droplets are larger and more of the coating lands on the part. Low pressure guns sit toward the second end of that range and rely on air volume to keep droplets fine enough.
 
-Finally, the air cap shapes the spray pattern. Side ports, sometimes called horns, help flatten the spray into a fan pattern. The operator or system setup may also control fan width, atomizing air, and fluid quantity. Together, these adjustments determine whether the spray is narrow and focused or broad and suitable for larger surfaces.
+**The horns shape the pattern.** Ports on the two horns of the air cap blow air from the sides and squeeze the round spray into a flat fan. A pattern valve sets how much air goes to the horns and therefore the fan width.
 
-## Why Low Pressure Matters
+### How automatic low pressure guns differ
 
-Low pressure matters because spray application is partly a question of transfer efficiency: how much of the coating actually reaches and remains on the intended surface. South Coast AQMD defines transfer efficiency as the ratio of coating solids adhering to an object compared with the amount of coating solids used in the application process.
+Automatic guns replace the trigger with an air cylinder. Air at around 0.3 MPa (44 psi) pushes a piston that pulls the needle back and opens the fluid path; when that signal air stops, a spring closes it, according to [Fuso Seiki](https://www.fusoseiki.co.jp/en/column/knowledge/223.html). A gun with a single air inlet must therefore atomize at that same 0.3 MPa, which increases scattering. Guns with two inlets separate the on/off air from the atomizing air, and three-inlet guns add a dedicated line for pattern air.
 
-A low pressure or HVLP-style spray process can improve transfer efficiency under suitable conditions. An EPA-supported fact sheet summarizing Iowa Waste Reduction Center findings reported that, on average, HVLP equipment improved transfer efficiency compared with conventional spray guns, and that technique training improved results further. These findings are best read as process-specific estimates rather than universal guarantees, but they help explain why low pressure technology is widely adopted in finishing operations.
-
-Reduced overspray can also have practical consequences beyond coating usage. Less airborne material may mean cleaner booths, lower filter loading, and reduced worker exposure risks when combined with appropriate ventilation and respiratory protection. NIOSH identifies HVLP spray guns, ventilation booths, and respiratory protection as common engineering and administrative controls for reducing exposure to paint overspray.
+That separation is what lets an automatic gun on a robot or reciprocator spray at low cap pressure. Taiwan-based Ranox, for example, lists atomizing air at 0.20–0.34 MPa (29–50 psi) for its [XA-11L/22L low pressure automatic spray guns](https://www.ranoxspray.com/pro-xa-11l22l-low-pressure-automatic-spray-gun.html), with air-cap pressure below 10 psi and air consumption of 410–530 L/min (14.5–18.7 cfm). The atomizing and pattern air on those guns is adjusted outside the robot, so settings can change without stopping the line.
 
 ## Low Pressure Spray Guns Compared with Other Spray Methods
 
-|Spray Method|General Operating Principle|Typical Strengths|Common Considerations|
-|---|---|---|---|
-|Low Pressure / HVLP Air Spray|Uses compressed air at relatively low air-cap pressure to atomize coating|Good control, reduced overspray potential, fine finishing|May require careful setup and adequate air volume|
-|Conventional Air Spray|Uses higher-pressure atomizing air|Strong atomization, familiar in many shops|Can create more overspray and lower transfer efficiency|
-|Airless Spray|Uses fluid pressure rather than air at the gun to atomize coating|High output, useful for large surfaces and thicker coatings|Different spray characteristics; may be less suited to delicate fine-finish work in some cases|
+HVLP is the only low pressure category with a legal definition. LVLP, "compliant" and "reduced pressure" (RP) are manufacturer categories, and the same label can mean different air-cap pressures from one brand to the next.
 
-The distinctions above are useful, but they are not absolute. A coating system should be selected based on substrate, target film build, part geometry, line speed, finish expectations, and applicable environmental or workplace requirements. Some air quality rules specifically recognize HVLP, electrostatic, and airless equipment as acceptable application methods in regulated spray coating operations, illustrating that different technologies may be appropriate in different settings.
+|   |   |   |   |   |
+|---|---|---|---|---|
+|Type|Pressure at the air cap|Typical air use|Where it fits|Main limits|
+|HVLP (high volume, low pressure)|0.1–10 psi (0.7–69 kPa), set by regulation|High; often quoted at 10–25 cfm (280–710 L/min)|Fine finishes; shops where HVLP is required by rule|Needs a large compressor or a turbine; heavy-bodied coatings are harder to atomize|
+|LVLP (low volume, low pressure)|No legal definition; some makers rate LVLP guns at 10 psi or less, others quote higher|Lower; often quoted at 5–18 cfm (140–510 L/min)|Smaller compressors; thin coatings|Counts as HVLP only if the cap pressure meets the HVLP range|
+|Compliant / RP|Above 10 psi, below conventional guns|Lower than HVLP at the same inlet pressure|Faster application where an equivalent gun is accepted|Must be approved as equivalent to HVLP where HVLP is required|
+|Conventional air spray|Commonly 35–60 psi (2.4–4.1 bar)|Varies with cap design|Finest atomization; high-viscosity coatings|More overspray and lower transfer efficiency|
+|Airless|No atomizing air; fluid pressure alone breaks up the coating|None for atomizing|High output on large surfaces and thicker coatings|Less control of the fan for fine finishing|
+
+Air-use ranges and conventional pressures are commonly quoted trade figures, as summarized by [Woodworking Network](https://www.woodworkingnetwork.com/best-practices-guide/sanding-and-finishing/selecting-spray-gun-wood-finishing); the HVLP range and the airless definition come from [40 CFR 63.11180](https://www.law.cornell.edu/cfr/text/40/63.11180). Nordson, for example, rates its LVLP guns against the same [10 psi (0.69 bar) air-cap limit](https://emanuals.nordson.com/finishing/files/Cont-Liq/1604287_01.pdf) used for HVLP, which is why the label alone says little. In one manual, a compliant version of a gun used [11.2 scfm against 15.5 scfm](https://www.manualslib.fr/manual/332584/3M-Graco-50261.html?page=15) for its HVLP version, both at 29 psi inlet.
+
+## Why Low Pressure Matters
+
+Low pressure matters because it raises transfer efficiency: the share of coating that ends up on the part. [Rule 481](https://www.aqmd.gov/docs/default-source/rule-book/rule-iv/rule-481.pdf) defines it as the weight or volume of coating solids adhering to the object, divided by the total coating solids used, expressed as a percentage. Every point of transfer efficiency lost becomes overspray on booth walls, in filters and in the air.
+
+The best-known numbers come from auto refinishing. A US EPA Design for the Environment fact sheet, based on studies at the Iowa Waste Reduction Center, reported [40% transfer efficiency for conventional guns, 49% for HVLP guns and 61% for HVLP guns used by trained painters](https://19january2017snapshot.epa.gov/sites/production/files/2015-06/documents/spray_with_hvlp_guns_and_save.pdf). The gun alone gained nine points; technique gained twelve more. The figures come from one type of operation and are not a guarantee elsewhere; what they show is that setup and technique moved the result as much as the gun did.
+
+Less overspray also means less coating in the painter's breathing zone. NIOSH reported that HVLP guns can [cut paint overspray concentrations by about 50%](https://stacks.cdc.gov/view/cdc/209689) in autobody shops. The UK Health and Safety Executive measured average isocyanate levels in the breathing zone of [1,067 µg/m³ with a properly set HVLP gun, against 1,708 µg/m³ with a conventional gun](https://www.hse.gov.uk/MVR/resources/videos/video2c.htm). When the same HVLP gun was run above the maker's recommended air pressure, the figure rose to 1,387 µg/m³: an over-pressured HVLP gun behaves more like a conventional one. NIOSH still pairs the gun with downdraft booths and respiratory protection rather than treating it as a substitute for them.
+
+## Where Rules Require Low Pressure Spraying
+
+In the US and the UK, rules for coating operations name HVLP as one accepted application method and allow other guns only if they prove comparable transfer efficiency. The gun's label does not settle compliance; the air-cap pressure or a documented test does.
+
+In the United States, the federal area-source rule for paint stripping and miscellaneous surface coating, known as "6H", requires spray-applied coatings to use [an HVLP gun, electrostatic application, an airless or air-assisted airless gun, or an equivalent technology](https://www.law.cornell.edu/cfr/text/40/63.11173) approved in writing by EPA. The same rule requires painters to be certified as trained in spray technique and equipment setup, with refresher training at least every five years. In Southern California, Rule 481 accepts HVLP, electrostatic and airless equipment, and the district keeps a list of [spray guns approved as equivalent to HVLP](https://www.aqmd.gov/home/permits/spray-equipment-transfer-efficiency), each backed by a transfer efficiency test.
+
+A high transfer efficiency claim is not the same as compliance under 6H. The Iowa Department of Natural Resources has pointed out that the rule [sets no minimum transfer efficiency](https://iowadnr.gov/media/2592/download): a gun outside the listed types needs written approval as an equivalent, even if its maker quotes more than 65%.
+
+In the UK, statutory guidance for vehicle respraying lists HVLP guns with a maximum atomisation pressure of 67.5 kPa, air-assisted airless and electrostatic equipment, or [any system shown to reach at least 65% transfer efficiency](https://assets.publishing.service.gov.uk/media/5a80754740f0b623026939fc/respraying-of-road-vehicles-process-guidance-note-6-34_11_.pdf). That efficiency is to be determined using European standard [EN 13966-1:2003](https://knowledge.bsigroup.com/products/determination-of-the-transfer-efficiency-of-atomising-and-spraying-equipment-for-liquid-coating-materials-flat-panels), a laboratory method that sprays flat panels. Its scope covers conventional, HVLP, LVLP, airless, air-assisted airless and rotary atomizers, so it gives a common basis for comparing gun types outside the US.
 
 ## Common Applications
 
-Low pressure spray guns are used in many industries that require controlled coating application. Examples include woodworking, furniture finishing, automotive refinishing, decorative coating, plastics, metal parts, and product finishing lines. In automated manufacturing, low pressure automatic spray guns are often integrated into systems where repeatability, controlled timing, and consistent spray geometry are important. Manufacturer and industry product references commonly position these guns for continuous or industrial low-pressure coating operations.
+Low pressure guns are used wherever a thin, even film matters more than raw output: automotive refinishing, furniture and cabinet finishing, plastic housings, cosmetic containers, hand tools and small metal parts. Air spray of this kind is aimed at [low to medium viscosity fluids](https://graco.com/us/en/in-plant-manufacturing/products/liquid-coating/spray-booth/spray-guns-applicators/air-spray-guns.html) and decorative or Class A finishes. The slower spray cloud also helps on parts with recesses, where high-velocity air tends to bounce coating back out; UK business guidance notes [better coverage of recesses](https://www.nibusinessinfo.co.uk/content/surface-finishing-better-techniques-and-equipment) as one reason to switch from conventional guns.
 
-Automatic models are especially useful when parts move through a production line or when a robot, reciprocator, or fixed spray station applies coating repeatedly. In those systems, the gun’s opening and closing cycle, fluid feed, atomizing air, and spray pattern can be synchronized with part movement. This improves repeatability, though final coating quality still depends on maintenance, material control, and process tuning.
+On production lines, automatic low pressure guns are mounted on fixed stations, reciprocators or robots and triggered as each part passes. Coatings are only part of the work: the same gun designs apply [metalworking oils, rust preventives, mold-release agents, fluxes and adhesives](https://www.fusoseiki.co.jp/en/column/knowledge/223.html), where the aim is a controlled amount of fluid rather than a decorative finish. Repeatability here comes from fixed spray distance and timing, but it still depends on stable air and fluid supply.
 
 ## Key Factors That Affect Performance
 
-A low pressure spray gun does not perform well simply because it is labeled “low pressure.” Several variables shape the outcome.
+A low pressure gun performs like a low pressure gun only when its setup keeps it in that range. Five factors decide most of the result.
 
-Coating viscosity is important. A thicker liquid generally requires different nozzle sizing, fluid pressure, or atomizing conditions than a thin coating. Spray distance also matters: holding the gun too far away can increase dry spray and overspray, while spraying too close may produce runs or uneven build. Pattern overlap, gun travel speed, air supply stability, and fluid adjustment all influence the final result.
+**Air-cap pressure, checked rather than assumed.** Because inlet and cap pressure differ, gun makers sell test air caps fitted with a gauge, such as [3M's HVLP test air cap](https://3m.com/3M/en_US/p/d/b40069797), to read the actual atomizing pressure while the gun is triggered. The test cap has to match the working cap. Coatings consultant Ron Joseph describes a shop that set 10 psi on a test cap with a smaller orifice than its working cap; when painters fitted the [other cap size](https://www.finishing.com/library/ronjoseph/sprayguns.html), the cap pressure no longer matched the reading.
 
-Maintenance is equally critical. Nozzle wear, clogged passages, contaminated air supply, or inconsistent fluid feed can distort the spray pattern and reduce finish quality. In automatic applications, improper valve timing or inconsistent actuation can also affect edge definition and film thickness. These are process-control issues, not merely equipment-choice issues.
+**Air supply that keeps up.** HVLP guns need their rated air volume at their rated inlet pressure for as long as the trigger is held. A compressor that meets the pressure but not the flow lets cap pressure sag mid-pass and atomization coarsens. Turbine systems avoid this but are limited by blower output.
+
+**Coating viscosity.** Lower air energy means less force to break up thick material. EPA's review of auto refinishing equipment lists the [inability to atomize coatings as finely as conventional guns](https://www.epa.gov/sites/default/files/2015-06/documents/isocyanate_profile_chapter_6.pdf) among HVLP's drawbacks. Heavier coatings generally need a larger nozzle, pressure feed or thinning within the coating supplier's limits; the right combination depends on the gun and the material.
+
+**Spray technique.** Distance, gun speed, overlap and keeping the gun square to the surface all change film build and overspray. In the EPA fact sheet above, training alone lifted HVLP transfer efficiency from 49% to 61%. Running the gun above its rated pressure to speed up work gives back much of the gain, as the HSE measurements show.
+
+**Cleanliness and wear.** Partly blocked horn holes or air-cap passages skew the fan, and a worn needle or nozzle changes flow. On automatic guns, inconsistent cylinder air or valve timing shows up as heavy or thin edges where the spray starts and stops.
 
 ## FAQ
 
-### 1. Is a low pressure spray gun the same as an HVLP spray gun?
+### Is a low pressure spray gun the same as an HVLP spray gun?
 
-Not always, but HVLP is the best-known low-pressure spray category. HVLP equipment is commonly defined by low pressure at the air cap, generally within the 0.1 to 10 psig range in regulatory definitions. Other reduced-pressure or low-pressure air spray designs may use related concepts without being identical in specification.
+Not always. HVLP is the one low pressure category defined in regulation, at 0.1–10 psi measured at the air cap. "Low pressure spray gun" is a broader trade term that also covers LVLP and reduced-pressure guns, which may or may not stay within that range.
 
-### 2. Does lower pressure always mean less overspray?
+### What pressure should an HVLP gun be set to?
 
-Lower pressure can reduce overspray when the system is properly configured, but overspray also depends on technique, fluid flow, part geometry, ventilation, and coating properties. NIOSH has documented overspray-reduction benefits for HVLP in specific spray-painting contexts, but results vary by application.
+Set the inlet pressure the gun's manual specifies, then confirm the cap reading with a test air cap. In the manual cited above, 29 psi (2.0 bar) at the inlet keeps the cap at or below 10 psi; other guns and air caps use different settings. Turning the regulator higher for speed pushes the gun out of the HVLP range.
 
-### 3. Can low pressure spray guns produce a high-quality finish?
+### Can an HVLP gun run on a small air compressor?
 
-Yes. They are often chosen for controlled finishing where appearance matters. However, finish quality depends on nozzle selection, air and fluid adjustment, coating formulation, and process consistency rather than the gun category alone.
+Only if the compressor can deliver the gun's rated air volume at the rated inlet pressure without falling behind. HVLP guns commonly need 10 cfm (280 L/min) or more, so small compressors are often paired with LVLP guns or replaced by a turbine unit instead.
 
-### 4. Are low pressure spray guns suitable for industrial automation?
+### How is a turbine HVLP system different from a compressor-fed HVLP gun?
 
-Yes. Automatic low pressure spray guns are used in production environments where repeatability and coordinated spray timing are needed. They are commonly paired with fixed stations, reciprocators, or robotic systems.
+A turbine produces low-pressure air directly instead of reducing high-pressure shop air inside the gun. Turbine output limits what it can spray: Fine Woodworking puts the [minimum atomization pressure for most finishes at about 2 psi](https://finewoodworking.com/2005/10/31/all-about-spray-guns) at the gun, so a turbine's rated pressure is worth comparing with the coatings it will spray.
 
-### 5. Do low pressure spray guns save coating material?
+### Does an HVLP gun remove the need for a respirator?
 
-They can improve material utilization in some processes. EPA-related findings on HVLP systems reported better transfer efficiency than conventional guns in studied scenarios, with operator training contributing further improvement. Exact savings depend on the operation.
-
-### 6. What is transfer efficiency?
-
-Transfer efficiency is the proportion of applied coating solids that actually adhere to the target object rather than being lost during application. It is a key concept in assessing spray process efficiency.
-
-### 7. What should be checked before selecting a low pressure spray gun?
-
-Important factors include coating type, viscosity, required finish, part size and shape, manual versus automated use, available air supply, desired output rate, and any relevant environmental or workplace requirements.
+No. HVLP guns reduce overspray, but NIOSH still recommends [spray booths and respiratory protection programs](https://stacks.cdc.gov/view/cdc/209689) alongside them, and HSE measurements show isocyanate exposure remains well above zero with a correctly set HVLP gun.
 
 ## Conclusion
 
-A low pressure spray gun is a controlled coating application tool that uses reduced atomizing pressure, often in an HVLP-style configuration, to deliver paint or other materials with improved placement and potentially less overspray than conventional high-pressure air spray systems. Its operating principle is straightforward: air and fluid are carefully managed inside the gun, the material is atomized at the nozzle, and the air cap shapes the final spray pattern.
-
-What makes the technology valuable is not simply “lower pressure,” but the balance it can provide between finish quality, material efficiency, and process control. In manual finishing, that balance can support cleaner, more deliberate application. In automated production, it can contribute to repeatable coating results when integrated into a well-designed system.
-
-For readers evaluating low pressure automatic spray gun options for industrial coating applications, [Ranox](https://www.ranox.com.tw/cate-low-pressure-automatic-spray-gun.html) provides an overview of relevant product solutions and configurations that may help inform further comparison.
+A low pressure spray gun trades some atomizing force for a softer spray that puts more coating on the part, and the number that defines it is the pressure at the air cap, not at the inlet. For HVLP that is 10 psi (69 kPa) or less in the US and 67.5 kPa in UK guidance. Whether a gun delivers its benefit in practice depends on keeping it in that range, feeding it enough air, matching it to the coating and spraying with good technique.
 
 ## References
 
-1. U.S. Environmental Protection Agency, [Spray with HVLP Guns and Save](https://19january2017snapshot.epa.gov/sites/production/files/2015-06/documents/spray_with_hvlp_guns_and_save.pdf)
-2. South Coast Air Quality Management District, [Rule 481: Spray Coating Operations](https://www.aqmd.gov/docs/default-source/rule-book/rule-iv/rule-481.pdf)
-3. South Coast Air Quality Management District, [Spray Equipment Transfer Efficiency](https://www.aqmd.gov/home/permits/spray-equipment-transfer-efficiency)
-4. National Institute for Occupational Safety and Health, [Control of Paint Overspray in Autobody Repair Shops](https://www.cdc.gov/niosh/docs/hazardcontrol/hc2.html)
-5. NIOSH Engineering Controls Database, [Autobody Repair – Painting](https://www.cdc.gov/niosh/engcontrols/ecd/detail5.html)
-6. Fuso Seiki, [Structure and Use of Automatic Spray Guns](https://www.fusoseiki.co.jp/en/column/knowledge/223.html)
-7. DeVilbiss, [Low Pressure, Air Atomisation Automatic Spray Guns Manual](https://sprayequipment.objects.frb.io/documents/DeVilbiss-Manuals/Devilbiss-AG361-AG361E-Automatic-Spray-Gun-Manual-SB-E-2-642.pdf)
+- U.S. Code of Federal Regulations, [40 CFR 63.11180, Definitions (Subpart HHHHHH)](https://www.law.cornell.edu/cfr/text/40/63.11180)
+- U.S. Code of Federal Regulations, [40 CFR 63.11173, Spray application requirements (Subpart HHHHHH)](https://www.law.cornell.edu/cfr/text/40/63.11173)
+- South Coast Air Quality Management District, [Rule 481: Spray Coating Operations](https://www.aqmd.gov/docs/default-source/rule-book/rule-iv/rule-481.pdf)
+- U.S. Environmental Protection Agency, Design for the Environment, [Spray with HVLP Guns and Save](https://19january2017snapshot.epa.gov/sites/production/files/2015-06/documents/spray_with_hvlp_guns_and_save.pdf)
+- Defra, [Process Guidance Note 6/34(11): Statutory guidance for re-spraying of road vehicles](https://assets.publishing.service.gov.uk/media/5a80754740f0b623026939fc/respraying-of-road-vehicles-process-guidance-note-6-34_11_.pdf)
+- BSI, [BS EN 13966-1:2003, Determination of the transfer efficiency of atomising and spraying equipment for liquid coating materials – Flat panels](https://knowledge.bsigroup.com/products/determination-of-the-transfer-efficiency-of-atomising-and-spraying-equipment-for-liquid-coating-materials-flat-panels)
+- National Institute for Occupational Safety and Health, [Hazard Controls HC2: Control of Paint Overspray in Autobody Repair Shops](https://stacks.cdc.gov/view/cdc/209689)
+- Health and Safety Executive, [Spraying with a HVLP gun with excessive air pressure](https://www.hse.gov.uk/MVR/resources/videos/video2c.htm)

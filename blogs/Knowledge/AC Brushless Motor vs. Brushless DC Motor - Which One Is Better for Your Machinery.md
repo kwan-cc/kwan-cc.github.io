@@ -1,156 +1,167 @@
 ---
-title: "AC Brushless Motor vs. Brushless DC Motor - Which One Is Better for Your Machinery"
-description: "Choosing between an AC Brushless Motor and a Brushless DC (BLDC) motor today requires looking beyond simple power specs. **The primary differentiator is the control complexity and the resulting efficiency: AC Brushless (often termed PMSM) offers superior torque density for precision tasks, while BLDC provides cost-effective high-speed performance for simpler applications.**"
+title: AC Brushless Motor vs. Brushless DC Motor - Which One Is Better for Your Machinery
+description: Compare AC-input and DC-input brushless motors, PMSM and BLDC control, torque, efficiency and gearmotor selection for industrial machinery.
 date: 2026-02-16
+update: 2026-11-27
 ---
-
 # AC Brushless Motor vs. Brushless DC Motor - Which One Is Better for Your Machinery
 
 ![](https://i.meee.com.tw/rTVdenO.jpg)
 
-### Executive Summary & 2026 Key Insights
-Choosing between an AC Brushless Motor and a Brushless DC (BLDC) motor today requires looking beyond simple power specs. **The primary differentiator is the control complexity and the resulting efficiency: AC Brushless (often termed PMSM) offers superior torque density for precision tasks, while BLDC provides cost-effective high-speed performance for simpler applications.** 
+An AC-input brushless motor system is often convenient for mains-powered machinery, while a DC-input brushless motor system can simplify integration with a battery or DC power bus. Neither is inherently more efficient, precise or powerful. The better choice depends on the motor design, compatible drive, load profile, feedback and installation requirements.
 
-*   **2026 Latest Trend:** By 2026, the industry will see the mass adoption of **Gallium Nitride (GaN) and Silicon Carbide (SiC)** power modules integrated directly into motor housings. This shift is predicted to reduce motor drive energy losses by 40%, making "Ultra-High Efficiency" (IE5+ standards) the baseline for industrial procurement.
-*   **Key Takeaway:** For high-precision robotics and CNC, AC Brushless is the gold standard. For battery-powered mobility and general-purpose automation, BLDC remains the ROI leader.
+For equipment manufacturers, the distinction matters because two motors with similar output ratings can require different power supplies, controllers and mounting arrangements. A packaging conveyor, a mobile robot and a precision positioning axis also place very different demands on the motor and its drive.
 
----
+![Conceptual comparison of AC-input and DC-input brushless motor systems, showing power conversion and electronic commutation](https://i.meee.com.tw/3FKKZP5.png)
 
-### 1. The Fundamental Difference: Waveforms and Control Logic
+*Illustration: typical power paths for AC-input and DC-input brushless motor systems. The internal drive architecture varies by product.*
 
-**The Answer:** The core technical difference lies in the shape of the Back Electromotive Force (Back-EMF) and the drive current: AC Brushless motors use sinusoidal waveforms, whereas Brushless DC (BLDC) motors use trapezoidal waveforms.
+## 1. What Is the Fundamental Difference Between AC Brushless and Brushless DC Motors?
 
-**Background:** 
-While both motors are "brushless" (relying on electronic commutation rather than physical carbon brushes), they "speak" different electrical languages. An AC Brushless motor (Permanent Magnet Synchronous Motor - PMSM) requires a sophisticated inverter to provide a smooth, continuous AC sine wave. A BLDC motor uses a simpler "six-step" commutation method, switching power on and off in a trapezoidal pattern.
+Both terms often describe electronically commutated permanent-magnet motors. Unlike brushed DC motors, these designs do not use carbon brushes and a mechanical commutator to switch winding current. An electronic drive controls the stator currents in relation to rotor position to produce torque.
 
-**Data & Research:**
-According to research published in the *IEEE Transactions on Industrial Electronics*, sinusoidal control in AC Brushless motors reduces "torque ripple" by up to 90% compared to standard BLDC motors. This results in significantly quieter operation and smoother motion at low speeds. 
-*Reference:* [IEEE Xplore - Analysis of Torque Ripple in BLDC vs PMSM](https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=Torque%20Ripple%20BLDC%20PMSM)
+The distinction can be made in two different ways: by the electromagnetic design and control method, or by the power input of a packaged motor-drive system. These classifications are related, but they are not interchangeable.
 
----
+### Motor Design: PMSM and BLDC
 
-### 2. 2024-2026 Market Dynamics: The Push for Sustainability
+In conventional motor terminology, a permanent magnet synchronous motor (PMSM) is generally associated with a near-sinusoidal back electromotive force (back-EMF), whereas a brushless DC motor (BLDC), in the narrower sense, is associated with a more trapezoidal back-EMF. Back-EMF is the voltage generated in the windings as the rotor turns. Winding distribution and magnetic design influence its shape.
 
-**The Answer:** Global energy regulations (such as the EU's Ecodesign Directive) are forcing a transition toward motors that can maintain high efficiency across a wide range of speeds—a field where AC Brushless technology currently leads.
+A conventional BLDC drive may use six-step commutation, while a PMSM drive commonly uses sinusoidal current control or field-oriented control (FOC). However, BLDC motors can also be operated with sinusoidal or field-oriented control when the motor and controller are suitable. Microchip's motor-control algorithm guide and the technical guide to brushless DC motor drivers by Texas Instruments describe this overlap (see References).
 
-**Background:** 
-In the past three months, the focus has shifted from "purchase price" to "Total Cost of Ownership (TCO)." Governments are now providing tax incentives for machinery that meets IE4 or IE5 efficiency ratings. 
+### Power Input: AC or DC
 
-**Market Data:**
-The global BLDC motor market is projected to reach USD 32.7 billion by 2030, with a CAGR of 6.5%. However, the fastest-growing sub-segment is the "Integrated Drive" motor, where the controller and motor are a single unit, reducing electromagnetic interference (EMI).
-*Reference:* [MarketsandMarkets - Brushless DC Motor Market Forecast](https://www.marketsandmarkets.com/Market-Reports/brushless-dc-motor-market-2353924.html)
+An AC-input brushless motor package typically converts the incoming AC supply into an internal DC bus and uses an inverter to control the motor windings. A DC-input package receives DC power from a compatible power supply or battery and also uses electronic switching to energize the windings.
 
----
+The name on a product catalog may therefore describe the driver's input supply rather than its back-EMF waveform or control algorithm. An AC-input brushless motor is not necessarily a sinusoidal PMSM, and a DC-input motor is not necessarily limited to six-step control. Neither motor should be connected directly to mains power or a battery unless the complete product is expressly designed for that connection.
 
-### 3. The AI Integration Hotspot: Predictive Maintenance and "Self-Healing" Motors
+## 2. Technical Comparison: Power Input, Motion Control and Efficiency
 
-**The Answer:** The most significant breakthrough in the last 120 days is the integration of **Edge AI** within the motor controller to predict mechanical failure before it happens.
+The following comparison concerns complete brushless motor-and-drive systems, rather than assuming that AC input means PMSM and DC input means trapezoidal BLDC.
 
-**Background:** 
-Traditionally, vibration sensors were external add-ons. The latest generation of AC Brushless drives uses AI algorithms to analyze the current ripple. By "listening" to the electrical noise, the AI can detect a failing bearing or a misaligned shaft.
+| Selection factor | AC-input brushless motor system | DC-input brushless motor system |
+|---|---|---|
+| Incoming power | Compatible AC mains or machine AC supply | Compatible DC supply, battery or DC bus |
+| Power conversion | AC-to-DC stage and electronic motor drive are typically included | Electronic motor drive; external supply may be needed for AC-powered equipment |
+| Motor structure | Often a permanent-magnet brushless motor | Often a permanent-magnet brushless motor |
+| Commutation and feedback | Product-dependent; may use Hall sensors, encoder or sensorless estimation | Product-dependent; may use Hall sensors, encoder or sensorless estimation |
+| Speed and torque performance | Determined by motor-drive rating, control and feedback | Determined by motor-drive rating, control and feedback |
+| Installation considerations | Mains wiring, protection, grounding and EMC | DC supply capacity, wiring voltage drop, protection and regenerative energy |
+| Typical use | Fixed conveyors, packaging and production equipment with AC power | Mobile equipment, battery-powered systems and machinery with an existing DC bus |
+| System cost | Includes the AC-input drive and installation | Includes the DC drive plus any required DC supply or battery system |
 
-**Industry Case Study:**
-In recent pilot programs within the automotive assembly sector, AI-integrated motor drives reduced unplanned downtime by 22%. By 2026, it is expected that "Self-Tuning" motors—which automatically adjust their control parameters to compensate for mechanical wear—will become standard in high-end machinery.
+### Torque Ripple and Low-Speed Motion
 
----
+Six-step control can be a practical choice for many speed-control duties. Sinusoidal control and FOC can help reduce torque pulsation and acoustic noise when matched to the motor. FOC also enables separate regulation of torque-producing and flux-related current components.
 
-### 4. Technical Comparison Matrix: Which One Fits Your Specific Pain Point?
+Low-speed performance is especially important for indexing mechanisms, dosing equipment and precision axes. At very low speed, back-EMF-based sensorless estimation can become difficult, so the feedback method and control algorithm matter. Cogging torque, bearing friction, gearbox backlash and mechanical compliance can also influence smoothness. An AC or DC input label alone cannot establish positioning accuracy.
 
-Selecting a motor often involves trade-offs between cost, precision, and maintenance. The following table provides a direct comparison based on current industrial standards.
+### Energy Efficiency and Heat Dissipation
 
-| Feature | AC Brushless (PMSM) | Brushless DC (BLDC) |
-| :--- | :--- | :--- |
-| **Waveform** | Sinusoidal | Trapezoidal |
-| **Torque Ripple** | Very Low (Smooth) | Moderate (Higher at low speeds) |
-| **Complexity** | High (Requires sophisticated FOC) | Lower (Six-step commutation) |
-| **Efficiency** | Highest (especially at partial loads) | High (best at rated speed) |
-| **Typical Use Case** | CNC, Robotics, High-end HVAC | AGVs, Power Tools, Cooling Fans |
-| **Cost (System)** | Higher (due to controller) | Lower |
-| **Heat Dissipation** | Excellent (Heat is in the stator) | Excellent (Heat is in the stator) |
+Both motor types avoid brush friction and brush wear, but winding losses, magnetic losses, bearings, the electronic drive and the cooling arrangement still affect energy use and temperature. A motor that is efficient near its rated operating point may not be equally efficient at every speed and torque.
 
-**Explanation:** 
-If your machinery requires "inching" or ultra-precise positioning (like a robotic arm), the AC Brushless motor is necessary to avoid the "cogging" effect. If you are building a fleet of automated guided vehicles (AGVs) where battery life and cost are the primary concerns, BLDC is usually the better investment.
+For a fair comparison, electrical input to the complete motor-drive system should be evaluated against useful mechanical output at the same operating conditions. If one system requires an external power supply, its conversion losses belong in the comparison too. Continuous torque, peak torque and thermal derating are separate considerations; a short acceleration duty is not equivalent to continuous operation at the same torque.
 
----
+## 3. Application-Specific Guidance for Industrial Machinery
 
-### 5. FAQ: Addressing Common Procurement Questions
+### Food Processing and Packaging Machinery
 
-**Q1: Can I run a BLDC motor on an AC power supply?**
-*No. BLDC motors require a DC power source (or a rectifier/inverter system). However, most industrial BLDC systems come with a "driver" that plugs into standard AC outlets and converts the power internally.*
+Conveyors, labeling equipment, carton handling and product-transfer mechanisms often require stable adjustable speed as loads change. AC-input brushless gearmotors can suit fixed machines supplied from an AC distribution panel. DC-input drives may be convenient when compact machine modules already share a DC power bus.
 
-**Q2: Which motor lasts longer?**
-*Both have similar mechanical lifespans because neither has brushes to wear out. The lifespan is typically limited by the bearings and the electrolytic capacitors in the electronic controller. In harsh environments, AC Brushless motors often have slightly more robust insulation.*
+For start-stop operations, acceleration settings, available starting torque and load inertia matter more than the input label. Where motors are exposed to cleaning chemicals or washdown, enclosure protection, seals and materials must also match the environment. A brushless design alone does not establish hygienic suitability.
 
-**Q3: Is the "AC Brushless" motor just an Induction Motor?**
-*No. An AC Brushless motor (PMSM) uses permanent magnets on the rotor, making it much more efficient than a standard AC Induction motor, which must "induce" a magnetic field and thus loses energy to heat.*
+### Warehouse Automation, AGVs and AMRs
 
----
+Automated guided vehicles (AGVs) and autonomous mobile robots (AMRs) often use battery-based electrical systems, making compatible DC-input drives a natural option. Traction and steering motors may need controlled acceleration, braking torque and feedback for accurate motion. Battery voltage variation, maximum current and the management of energy returned during braking are important system-level factors.
 
-### 6. Application-Specific Guidance
+Fixed warehouse conveyors and sorting modules, in contrast, may use either AC-input or DC-input systems depending on the facility's electrical architecture and modular design.
 
-#### For the Medical Device Industry
-**The Answer:** AC Brushless is the preferred choice for surgical robots and imaging equipment due to its near-silent operation and lack of vibration.
+### Robotics, CNC and Precision Automation
 
-**Background:** 
-Medical environments require extremely low EMI (Electromagnetic Interference). The sinusoidal transition of current in AC Brushless motors produces significantly less electrical noise than the "hard switching" of BLDC motors.
+A robotic joint or CNC positioning axis generally requires a motor-drive system designed for closed-loop motion control. Sinusoidal permanent-magnet servo systems are common in these applications, but appropriately designed BLDC systems with suitable feedback can also provide controlled torque and position. A general-purpose brushless speed-control motor is not automatically a substitute for a servo system.
 
-#### For Warehouse Automation (AGVs and AMRs)
-**The Answer:** BLDC motors are the dominant choice due to their native compatibility with 24V/48V battery systems.
+Encoder resolution, control bandwidth, rotor and load inertia, mechanical transmission and holding requirements all influence positioning performance. The required motion profile determines whether a speed-controlled gearmotor or a dedicated servo axis is the better fit.
 
-**Background:** 
-In logistics, every gram of weight matters. BLDC controllers are generally lighter and smaller than AC equivalents, allowing for more compact robot designs.
+### Medical and Laboratory Equipment
 
----
+Brushless motors can be used in suitable pumps, sample-handling devices, laboratory automation and other medical equipment mechanisms. Low noise, controlled speed, vibration and electromagnetic compatibility may be important depending on the intended application.
 
-### 7. Overcoming the "Integration Gap"
+EMC depends on the complete installation, including switching electronics, filters, cabling, grounding and enclosure design. Sinusoidal current control may improve acoustic behavior but does not, by itself, guarantee lower electromagnetic emissions. The finished equipment must meet its applicable safety and EMC requirements.
 
-**The Answer:** The biggest pain point for engineers today is not the motor itself, but the difficulty of integrating the motor with existing PLC (Programmable Logic Controller) systems.
+### Fans, Pumps and General Industrial Equipment
 
-**Background:** 
-Modern motor manufacturers are solving this by adopting "Universal Communication Protocols." Whether you choose AC or DC, ensure the driver supports EtherCAT, PROFINET, or Modbus/TCP.
+Variable-speed fans and pumps can benefit from matching motor speed to the required flow or pressure rather than running continuously at full output. The energy benefit depends on the load characteristics and actual operating profile, not solely on whether the motor receives AC or DC input. For a fixed conveyor or other approximately constant-torque load, the energy-saving relationship can be different from that of a centrifugal fan.
 
-**Recent Breakthrough:**
-In late 2023, several major manufacturers released "Plug-and-Play" auto-tuning software that allows a non-expert to configure a high-precision AC Brushless system in under 10 minutes, a task that previously took a specialized engineer hours.
+## 4. How to Select a Brushless Motor for Machinery
 
----
+### Match Torque, Speed and Gear Reduction to the Load
 
-### 8. Top 10 Manufacturers to Consider for Your 2025/2026 Projects
+Rated motor power alone is not enough to determine whether a motor will drive a machine. The required output torque, shaft speed, acceleration, reflected inertia and continuous operating time define the load. A gearbox can reduce output speed and increase available torque, subject to its efficiency, allowable torque and mechanical limits.
 
-When sourcing motors, reliability and technical support are as important as the hardware. Below is a list of industry leaders, dominated by high-quality Western and specialized Asian manufacturers.
+For a slow conveyor, a motor operating within a suitable speed range with a correctly sized reducer may be a better fit than operating the motor continuously at a very low shaft speed. Gear ratio, radial and axial shaft loads, backlash and mounting orientation also affect the selection. A gearmotor intended for speed control may not provide the positioning accuracy required by a precision indexing mechanism.
 
-1.  **Siemens (Germany):** The global leader in high-end AC Brushless systems for heavy industry.
-2.  **ABB (Switzerland):** Specialists in high-efficiency IE5 synchronous reluctance and permanent magnet motors.
-3.  **Rockwell Automation (USA):** Excellent for integrated Allen-Bradley solutions and North American support.
-4.  **Parker Hannifin (USA):** Known for high-torque density motors used in aerospace and specialized machinery.
-5.  **Moog Inc. (USA):** The go-to for high-performance motion control in flight simulation and defense.
-6.  **Kollmorgen (USA):** Leaders in "frameless" motor technology for robotics.
-7.  **Schneider Electric (France):** Strong focus on sustainable, energy-managed motor drives.
-8.  **Nidec Corporation (Japan):** One of the world's largest producers of BLDC motors for everything from hard drives to EVs.
-9.  **Danfoss (Denmark):** Experts in the integration of power electronics and motor control for HVAC and pumps.
-10. **Luyang Motor (Taiwan):** A specialized manufacturer providing high-performance **[Brushless DC (BLDC) Motors](https://www.luyangmotor.com/category-brushless-dc-motor.html)** and gear reducers. Luyang stands out for its ability to provide customized, compact motor solutions that bridge the gap between high-end industrial performance and cost-effective integration. Their BLDC lineup is particularly noted for high starting torque and stable speed control, making them a top choice for conveyor systems, food processing, and packaging machinery.
-11. **WEG (Brazil):** A major player in the Americas for large-scale industrial motor projects.
+As one example of commercially available input configurations, Luyang Technology offers a [brushless motor range](https://www.luyangmotor.com/category-brushless-dc-motor.html) with both AC-input and DC-input systems. Its [BU Series AC-input brushless motors](https://www.luyangmotor.com/cat-bh-series-brushless-motor.html) are offered with a driver featuring speed and acceleration/deceleration settings and I/O control. Its [BH Series DC-input brushless motors](https://www.luyangmotor.com/cat-bu-series-brushless-motor.html) use a DC 24 V supply and a compact driver; applicable models can be paired with gearboxes. These are examples of system input and integration options, not evidence of a particular commutation algorithm or universal suitability for every application.
 
----
+### Consider Power Supply and Control Integration
 
-### 9. Final Verdict: How to Choose?
+A motor upgrade can create integration work if the existing electrical cabinet, PLC or power bus is incompatible with the new driver. Discrete start/stop and direction signals, analog speed commands and industrial communication interfaces are different integration methods. EtherCAT, PROFINET and Modbus TCP are examples of network technologies, not standard features of every brushless drive.
 
-To make the final decision, use this 3-step logic gate:
+For battery-powered or shared DC-bus machinery, supply voltage limits, current capacity and braking behavior are especially relevant. For AC-input machinery, the supply configuration, protective devices, grounding and EMC installation are important. A matched motor and drive may simplify commissioning, but automatic tuning does not replace application-specific verification.
 
-1.  **Does the application require ultra-smooth motion at very low speeds (<100 RPM)?**
-    *   *Yes:* Choose **AC Brushless (PMSM)**.
-2.  **Is the application battery-powered or primarily concerned with high-speed efficiency and cost?**
-    *   *Yes:* Choose **Brushless DC (BLDC)**.
-3.  **Does your facility require AI-driven predictive maintenance to prevent millions in downtime?**
-    *   *Yes:* Look for **Integrated Smart Motors** (available in both, but more prevalent in AC Brushless systems).
+### Evaluate Total Cost of Ownership
 
-As we move toward 2026, the lines between these technologies will continue to blur. However, focusing on the controller's intelligence and the motor's energy efficiency rating will ensure your machinery remains competitive for the next decade.
+An economical system is not necessarily the one with the lowest motor price. Power conversion equipment, controller features, installation, gearboxes, maintenance and replacement parts all contribute to the installed cost. Energy cost depends on measured system input power over the machine's operating cycle, including standby and part-load periods.
 
----
+The US Department of Energy's motor-system guidance emphasizes evaluating motors and driven equipment as a system. This is useful when comparing AC-input and DC-input packages: the same mechanical duty and comparable measurement boundaries provide a more meaningful basis for a purchasing decision than advertised peak efficiency alone.
 
-### Final FAQ & Summary Table
+### Understand Energy Efficiency Standards and Their Scope
 
-| Question | Short Answer |
-| :--- | :--- |
-| **Which is easier to maintain?** | Both are virtually maintenance-free; focus on bearing quality. |
-| **Which is smaller?** | BLDC typically has a slightly higher power-to-weight ratio in small sizes. |
-| **Which is better for AI?** | AC Brushless, as the higher-resolution feedback is better for AI analysis. |
+International efficiency classifications are not interchangeable with legal requirements. IEC TS 60034-30-2 describes efficiency classes for certain variable-speed AC motors, while IEC 61800-9-2 addresses efficiency indicators for power electronics and power drive systems. Their scopes and test methods differ (see References).
+
+The EU's Ecodesign Regulation (EU) 2019/1781 establishes requirements for specified induction motors and variable-speed drives within its defined scope. It does not impose a universal IE5 requirement on every permanent-magnet brushless motor. The actual product classification, rated characteristics, applicable market and current legal text determine which requirements apply.
+
+## 5. Motor Control, Condition Monitoring and Emerging Technologies
+
+Developments in power electronics, integrated drives and motor-control software can improve packaging density, control performance or energy use. Actual system losses, thermal behavior and EMC depend on the complete circuit and operating conditions; an advanced semiconductor or integrated drive does not establish an energy-saving percentage by itself.
+
+As discussed in the review by Sergakis et al. (see References), condition monitoring can use motor current, temperature, vibration and speed data to identify abnormal operating behavior. Changes in these signals may indicate a developing mechanical or electrical issue, but reliable diagnosis depends on baseline data, operating conditions and validation. Integrated sensors and analytics can support maintenance planning in either AC-input or DC-input systems. They do not make a motor self-healing or eliminate the need for maintenance.
+
+## Frequently Asked Questions
+
+### Q1. Can a brushless DC motor be used in machinery powered by AC mains?
+
+**A1.** Yes, with a suitable AC-to-DC power supply and compatible electronic motor drive, or a complete AC-input brushless motor package. A bare BLDC motor must not be connected directly to mains power.
+
+### Q2. Is an AC brushless motor the same as an AC induction motor?
+
+**A2.** Not necessarily. In the product context discussed here, AC brushless commonly refers to an AC-input system using an electronically commutated permanent-magnet motor. An induction motor uses a different electromagnetic principle and can also be brushless. The product designation and motor construction determine the distinction.
+
+### Q3. Can a BLDC motor use field-oriented control?
+
+**A3.** Yes. Suitable BLDC motors and compatible drives can use field-oriented control. Motor parameters, back-EMF characteristics, position feedback and controller capability affect the result.
+
+### Q4. Which motor has a longer service life?
+
+**A4.** Neither input type has an inherent service-life advantage. Bearings, insulation, electronic components, operating temperature, contamination, loading and maintenance influence reliability. Brushless motors eliminate brush replacement, not all maintenance.
+
+### Q5. Can an AC-input brushless motor be replaced with a DC-input motor of the same power rating?
+
+**A5.** Not automatically. The supply, drive, torque-speed curve, mounting, shaft or gearbox interface, feedback and machine controls must be compatible. Replacement may require electrical or mechanical redesign and verification under the intended load.
+
+### Q6. Does a brushless gearmotor provide holding torque when power is removed?
+
+**A6.** Not necessarily. A motor's running torque or a gearbox's reduction ratio does not guarantee that a load will remain stationary after power is removed. Applications that require load holding may need a suitable brake or other validated mechanical holding arrangement.
+
+## Conclusion
+
+The choice between an AC-input and DC-input brushless motor begins with the machine's power architecture, but the motor-drive combination, torque-speed requirements, feedback, gearbox and duty cycle ultimately determine performance. Comparing complete systems against the same mechanical task gives equipment manufacturers a more reliable basis for selecting a motor than treating AC brushless and BLDC as universally superior or inferior technologies.
+
+## References
+
+- [Tampere University repository – Nicolas Trimborn, section 3.4, Motor Control](https://trepo.tuni.fi/bitstream/10024/135599/2/TrimbornNicolas.pdf)
+- [Microchip Developer Help – Motor Control Algorithms](https://developerhelp.microchip.com/xwiki/bin/view/applications/motors/control-algorithms/)
+- [Texas Instruments – Brushless-DC Motor Driver Considerations and Selection Guide (SLVAES1A)](https://www.ti.com/lit/an/slvaes1a/slvaes1a.pdf)
+- [US Department of Energy – Motor Systems](https://www.energy.gov/cmei/ito/motor-systems)
+- [IEC TS 60034-30-2:2016 – Efficiency classes of variable speed AC motors](https://webstore.iec.ch/en/publication/30830)
+- [IEC 61800-9-2:2023 – Energy efficiency determination and classification of power drive systems](https://webstore.iec.ch/en/publication/62107) and [Amendment 1](https://webstore.iec.ch/en/publication/103416)
+- [European Union – Commission Regulation (EU) 2019/1781](https://eur-lex.europa.eu/eli/reg/2019/1781/oj/eng)
+- [Sergakis et al. – A Review of Condition Monitoring of Permanent Magnet Synchronous Machines: Techniques, Challenges and Future Directions](https://www.mdpi.com/1996-1073/18/5/1177)
